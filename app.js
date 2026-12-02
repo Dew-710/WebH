@@ -6,7 +6,7 @@ const articles = [
     "slug": "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo",
     "title": "Xỏ khuyên có đi bơi được không? Những điều cần biết sau khi xỏ",
     "category": "Cách chăm sóc",
-    "date": "25.10.2026",
+    "date": "05.12.2026",
     "image": "assets/images/xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo.jpg",
     "excerpt": "Xỏ khuyên có đi bơi được không? Tìm hiểu thời gian hồi phục, những rủi ro khi tiếp xúc với nước hồ bơi, nước biển và cách chăm sóc lỗ xỏ an toàn.",
     "intro": "Sau khi xỏ khuyên, nhiều người thường băn khoăn liệu có thể đi bơi, tắm biển hoặc tham gia các hoạt động dưới nước như bình thường hay không. Đặc biệt vào mùa hè, việc phải hạn chế bơi lội có thể gây bất tiện cho những ai yêu thích du lịch và các hoạt động ngoài trời.\n\nTuy nhiên, lỗ xỏ mới là vùng mô đang trong quá trình hồi phục, vì vậy việc tiếp xúc với nước hồ bơi, nước biển hoặc nguồn nước tự nhiên có thể làm tăng nguy cơ nhiễm khuẩn và kích ứng. Vậy xỏ khuyên bao lâu thì được đi bơi? Làm thế nào để nhận biết lỗ xỏ đã lành và chăm sóc đúng cách? Cùng Piercing Danang tìm hiểu những thông tin cần thiết trong bài viết dưới đây nhé!",
@@ -33,192 +33,7 @@ const articles = [
     "staticPath": "posts/xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo.html",
     "updatedAt": "2026-11-24T09:01:06.990Z"
   },
-  {
-    slug: "kinh-nghiem-chon-tiem-xo-khuyen",
-    title: "Kinh nghiệm chọn tiệm xỏ khuyên an toàn tại Đà Nẵng",
-    category: "Kinh nghiệm",
-    date: "10.06.2025",
-    image: "studio.jpg",
-    excerpt: "Những tiêu chí quan trọng giúp bạn tìm được tiệm xỏ khuyên uy tín, đảm bảo vệ sinh và an toàn khi thực hiện.",
-    likes: 88,
-    intro: "Một trải nghiệm xỏ tốt bắt đầu từ việc chọn đúng studio. Không gian đẹp là điểm cộng, nhưng quy trình vô trùng và năng lực tư vấn mới là những yếu tố cần được ưu tiên.",
-    sections: [
-      ["Quan sát quy trình vệ sinh", "Kim xỏ phải được mở mới trước mặt khách, bề mặt thao tác cần được khử khuẩn và kỹ thuật viên phải thay găng đúng lúc. Dụng cụ tái sử dụng cần được hấp tiệt trùng bằng thiết bị phù hợp."],
-      ["Kiểm tra chất liệu trang sức", "Titanium chuẩn cấy ghép thường là lựa chọn phù hợp cho lỗ xỏ mới. Hãy yêu cầu tiệm giải thích rõ chất liệu, kích thước và lý do mẫu khuyên được chọn phù hợp với vị trí xỏ."],
-      ["Đánh giá chất lượng tư vấn", "Kỹ thuật viên cần hỏi về sức khỏe, tiền sử dị ứng, thói quen sinh hoạt và kỳ vọng thẩm mỹ trước khi đánh dấu vị trí. Một tư vấn tốt luôn nói rõ cả rủi ro lẫn thời gian hồi phục."],
-      ["Ưu tiên nơi có chính sách theo dõi", "Studio chuyên nghiệp thường có lịch kiểm tra lại, hướng dẫn downsizing và kênh liên hệ khi khách gặp dấu hiệu bất thường. Đây là phần quan trọng của dịch vụ, không phải phần bổ sung."]
-    ]
-  },
-  {
-    slug: "5-kieu-xo-duoc-yeu-thich",
-    title: "Top 5 kiểu xỏ mới được yêu thích hiện nay",
-    category: "Xu hướng",
-    date: "12.06.2025",
-    image: "hero-ear.jpg",
-    excerpt: "Từ những kiểu xỏ cổ điển đến hiện đại, 5 lựa chọn nổi bật giúp bạn khám phá phong cách phù hợp.",
-    likes: 74,
-    intro: "Xu hướng piercing hiện nay đề cao sự cân bằng giữa cá tính, khả năng chăm sóc và cấu trúc tai. Một bố cục đẹp không nhất thiết phải có thật nhiều lỗ xỏ.",
-    sections: [
-      ["Stacked lobe", "Hai hoặc ba lỗ xỏ nhỏ được sắp theo đường cong dái tai tạo cảm giác tinh tế và dễ phối. Đây là lựa chọn thân thiện cho người mới bắt đầu."],
-      ["Flat piercing", "Vị trí phẳng ở phần sụn trên là không gian lý tưởng cho các đầu khuyên nhỏ, đá sáng hoặc cụm trang sức tối giản."],
-      ["Conch", "Conch tạo điểm nhấn ở trung tâm tai. Khi đã lành, vị trí này có thể phối stud hoặc vòng ôm và phù hợp với nhiều phong cách."],
-      ["Helix đôi", "Hai lỗ helix đặt gần nhau tạo nhịp điệu rõ ràng ở vành tai. Cần đủ khoảng trống để hạn chế va chạm trong thời gian đầu."],
-      ["Curated ear", "Thay vì chọn từng lỗ riêng lẻ, curated ear xây dựng bố cục tổng thể dựa trên cấu trúc tai, tỉ lệ và bộ trang sức đồng nhất."]
-    ]
-  },
-  {
-    slug: "xu-huong-xo-tai-nhieu-lo",
-    title: "Xu hướng xỏ tai nhiều lỗ - Phong cách cá tính, không lạc giá trị riêng",
-    category: "Xu hướng",
-    date: "10.06.2025",
-    image: "ear-card.jpg",
-    excerpt: "Xỏ nhiều lỗ tai không chỉ là xu hướng thẩm mỹ mà còn là cách thể hiện cá tính và phong cách riêng.",
-    likes: 56,
-    intro: "Một bố cục nhiều lỗ đẹp cần được lên kế hoạch theo cấu trúc tai và nhịp sống thực tế. Việc xỏ dồn quá nhiều vị trí cùng lúc có thể khiến quá trình chăm sóc trở nên khó khăn.",
-    sections: [
-      ["Bắt đầu từ một bố cục", "Hãy xác định điểm nhấn chính, vùng chuyển tiếp và các lỗ nền. Cách tiếp cận này giúp bộ khuyên có trật tự thay vì trông rời rạc."],
-      ["Chia thành nhiều buổi", "Các vị trí sụn thường cần thời gian dài để lành. Chia kế hoạch thành từng giai đoạn giúp bạn ngủ, vệ sinh và theo dõi phản ứng của cơ thể dễ dàng hơn."],
-      ["Giữ một ngôn ngữ trang sức", "Màu kim loại, kích thước đá và hình khối nên có mối liên hệ. Một chi tiết khác biệt có thể làm điểm nhấn, nhưng phần còn lại cần đủ yên để tổng thể cân bằng."],
-      ["Ưu tiên sự thoải mái", "Phong cách tốt là phong cách có thể đồng hành lâu dài. Hãy cân nhắc tai nghe, mũ bảo hiểm, công việc và thói quen ngủ khi lên vị trí xỏ."]
-    ]
-  },
-  {
-    slug: "luu-y-khi-xo-khuyen-mui",
-    title: "Top 5 lưu ý khi mới xỏ khuyên mũi",
-    category: "Kiến thức",
-    date: "26.06.2025",
-    image: "nose.jpg",
-    excerpt: "Từ cách vệ sinh, chế độ ăn uống đến những điều cần tránh giúp quá trình lành thương diễn ra an toàn.",
-    likes: 132,
-    intro: "Lỗ xỏ mũi nằm ở vùng dễ va chạm và tiếp xúc với mỹ phẩm. Chăm sóc đúng trong những tuần đầu giúp hạn chế kích ứng và tránh làm chậm quá trình lành.",
-    sections: [
-      ["Không tự xoay khuyên", "Việc xoay khuyên có thể kéo theo bụi bẩn và làm tổn thương mô non. Chỉ chạm vào vùng xỏ khi đã rửa tay và thực sự cần vệ sinh."],
-      ["Vệ sinh nhẹ nhàng", "Dùng nước muối sinh lý 0,9% một đến hai lần mỗi ngày, sau đó thấm khô bằng vật liệu sạch dùng một lần."],
-      ["Tránh mỹ phẩm quanh lỗ xỏ", "Kem nền, tẩy trang và sản phẩm dưỡng có thể tích tụ quanh khuyên. Giữ khoảng cách an toàn cho đến khi mô ổn định."],
-      ["Cẩn thận khi thay đồ", "Khuyên mũi dễ mắc vào khăn, áo cổ nhỏ và khẩu trang. Di chuyển chậm để tránh lực kéo đột ngột."],
-      ["Không thay khuyên quá sớm", "Chỉ thay trang sức khi lỗ xỏ đã ổn định hoặc theo tư vấn của kỹ thuật viên. Bề ngoài có thể lành trước phần mô bên trong."]
-    ]
-  },
-  {
-    slug: "quy-trinh-xo-khuyen-an-toan",
-    title: "Quy trình xỏ khuyên an toàn tại Piercing Đà Nẵng",
-    category: "Kiến thức",
-    date: "08.06.2025",
-    image: "process.jpg",
-    excerpt: "Tìm hiểu về dụng cụ, kỹ thuật và tiêu chuẩn vệ sinh trong quá trình xỏ khuyên.",
-    likes: 102,
-    intro: "Quy trình xỏ chuyên nghiệp cần rõ ràng từ tư vấn, chuẩn bị dụng cụ đến hướng dẫn theo dõi sau xỏ. Khách hàng có quyền đặt câu hỏi ở mọi bước.",
-    sections: [
-      ["Tư vấn và kiểm tra", "Kỹ thuật viên trao đổi về vị trí, tiền sử sức khỏe, phong cách sinh hoạt và kiểm tra cấu trúc vùng xỏ trước khi đánh dấu."],
-      ["Chuẩn bị vô trùng", "Trang sức, dụng cụ và bề mặt thao tác được chuẩn bị theo quy trình kiểm soát nhiễm khuẩn. Kim xỏ dùng một lần được mở mới."],
-      ["Thực hiện", "Vị trí được xác nhận lại trước khi xỏ. Kỹ thuật viên thao tác dứt khoát, lắp trang sức phù hợp và kiểm tra độ thoáng cho mô sưng tự nhiên."],
-      ["Hướng dẫn sau xỏ", "Khách nhận hướng dẫn vệ sinh, các dấu hiệu cần theo dõi, thời điểm kiểm tra lại và mốc dự kiến thay trang sức."]
-    ]
-  },
-  {
-    slug: "cach-cham-soc-lo-xo-dung-cach",
-    title: "Cách chăm sóc lỗ xỏ khuyên đúng cách",
-    category: "Cách chăm sóc",
-    date: "03.06.2025",
-    image: "aftercare.jpg",
-    excerpt: "Hướng dẫn vệ sinh, chế độ ăn uống và những lưu ý quan trọng sau khi xỏ.",
-    likes: 97,
-    intro: "Chăm sóc lỗ xỏ không cần nhiều sản phẩm. Điều quan trọng nhất là giữ tay sạch, vệ sinh vừa đủ và hạn chế mọi lực kéo hoặc áp lực kéo dài lên vùng xỏ.",
-    sections: [
-      ["Vệ sinh 1-2 lần mỗi ngày", "Rửa tay, dùng nước muối sinh lý vô trùng và thấm khô nhẹ nhàng. Vệ sinh quá nhiều có thể làm da khô, kích ứng và kéo dài thời gian hồi phục."],
-      ["Không dùng cồn hoặc oxy già", "Các chất sát khuẩn mạnh có thể gây tổn thương mô đang lành. Không tự bôi thuốc mỡ hoặc sản phẩm không được hướng dẫn."],
-      ["Tránh áp lực", "Không nằm đè lên tai mới xỏ. Vệ sinh vỏ gối, tai nghe và điện thoại thường xuyên để giảm tiếp xúc với bụi bẩn."],
-      ["Theo dõi tiến triển", "Sưng nhẹ và tiết dịch trong giai đoạn đầu có thể là phản ứng bình thường. Nếu đau tăng, nóng đỏ lan rộng hoặc có sốt, hãy liên hệ cơ sở y tế."]
-    ]
-  },
-  {
-    slug: "11-nguyen-tac-cham-soc-lo-xo",
-    title: "11 nguyên tắc quan trọng để chăm sóc lỗ xỏ",
-    category: "Cách chăm sóc",
-    date: "08.06.2025",
-    image: "hero-ear.jpg",
-    excerpt: "11 nguyên tắc giúp lỗ xỏ khỏe mạnh, hạn chế viêm nhiễm và giữ được vẻ đẹp lâu dài.",
-    likes: 146,
-    intro: "Lỗ xỏ là một vết thương nhỏ, dễ bị vi khuẩn tấn công nếu không được chăm sóc đúng cách. Một thói quen ổn định và kiên nhẫn quan trọng hơn việc sử dụng quá nhiều sản phẩm.",
-    principles: [
-      "Vệ sinh lỗ xỏ đều đặn và đúng cách",
-      "Không thường xuyên chạm tay, xoay hoặc kéo khuyên",
-      "Không tự ý tháo hoặc thay khuyên khi lỗ xỏ chưa ổn định",
-      "Hạn chế va chạm và áp lực lên lỗ xỏ",
-      "Giữ lỗ xỏ sạch và khô thoáng",
-      "Tránh để mỹ phẩm và hóa chất tiếp xúc với lỗ xỏ",
-      "Lựa chọn khuyên có chất liệu và kiểu dáng phù hợp",
-      "Chú ý vệ sinh sau khi vận động hoặc tiếp xúc môi trường bụi bẩn",
-      "Theo dõi những thay đổi của lỗ xỏ",
-      "Duy trì chế độ sinh hoạt và dinh dưỡng hợp lý",
-      "Kiên nhẫn chờ lỗ xỏ hồi phục hoàn toàn"
-    ]
-  },
-  {
-    slug: "ve-sinh-lo-xo-dung-cach",
-    title: "Vệ sinh lỗ xỏ đúng cách - Những điều bạn cần biết",
-    category: "Vệ sinh lỗ xỏ",
-    date: "08.06.2025",
-    image: "aftercare.jpg",
-    excerpt: "Vệ sinh lỗ xỏ thường xuyên, đúng cách giúp ngăn ngừa viêm nhiễm và hỗ trợ hồi phục.",
-    likes: 89,
-    intro: "Một quy trình vệ sinh tốt cần nhẹ nhàng, nhất quán và không làm gián đoạn mô đang hồi phục.",
-    sections: [
-      ["Chuẩn bị", "Rửa tay bằng xà phòng, chuẩn bị nước muối sinh lý vô trùng 0,9% và gạc hoặc khăn giấy sạch dùng một lần."],
-      ["Làm sạch", "Làm ẩm vùng xỏ để các mảng khô mềm ra, sau đó loại bỏ nhẹ nhàng. Không cạy, kéo hoặc xoay trang sức."],
-      ["Làm khô", "Thấm khô hoàn toàn sau khi vệ sinh. Độ ẩm kéo dài, đặc biệt ở mặt sau tai, có thể gây kích ứng."],
-      ["Tần suất", "Một đến hai lần mỗi ngày thường là đủ. Sau khi bơi hoặc vận động ra nhiều mồ hôi, có thể rửa lại bằng nước sạch."]
-    ]
-  },
-  {
-    slug: "dau-hieu-lo-xo-nhiem-trung",
-    title: "Dấu hiệu lỗ xỏ bị nhiễm trùng và cách xử lý",
-    category: "Dấu hiệu cần lưu ý",
-    date: "03.06.2025",
-    image: "warning.jpg",
-    excerpt: "Nhận biết sớm các dấu hiệu bất thường để xử lý kịp thời và tránh biến chứng.",
-    likes: 114,
-    intro: "Không phải mọi vết sưng đều là nhiễm trùng. Phân biệt phản ứng hồi phục, kích ứng và dấu hiệu nhiễm trùng giúp bạn xử lý đúng cách.",
-    sections: [
-      ["Phản ứng thường gặp", "Đỏ nhẹ, nhạy cảm và tiết một lượng nhỏ dịch trong ở giai đoạn đầu có thể là phản ứng bình thường của cơ thể."],
-      ["Dấu hiệu cần chú ý", "Đau tăng dần, vùng đỏ lan rộng, nóng rõ, dịch đặc có mùi hoặc sốt là những dấu hiệu cần được đánh giá sớm."],
-      ["Không tự tháo khuyên", "Tự tháo khuyên khi nghi nhiễm trùng có thể khiến bề mặt đóng lại trong khi ổ viêm còn bên trong. Hãy hỏi kỹ thuật viên và cơ sở y tế trước."],
-      ["Khi nào cần đi khám", "Nếu triệu chứng nặng lên nhanh, ảnh hưởng toàn thân hoặc nằm ở vùng sụn, hãy đến cơ sở y tế để được thăm khám."]
-    ]
-  },
-  {
-    slug: "san-pham-cham-soc-lo-xo",
-    title: "Top 5 sản phẩm chăm sóc lỗ xỏ được tin dùng",
-    category: "Sản phẩm chăm sóc",
-    date: "28.05.2025",
-    image: "products.jpg",
-    excerpt: "Năm nhóm sản phẩm phổ biến, an toàn và hữu ích trong quá trình chăm sóc lỗ xỏ.",
-    likes: 65,
-    intro: "Sản phẩm tốt nhất thường là sản phẩm đơn giản, có thành phần rõ ràng và không gây kích ứng. Không nên mua nhiều sản phẩm chỉ vì được quảng cáo cho piercing.",
-    sections: [
-      ["Nước muối sinh lý vô trùng", "Dung dịch NaCl 0,9% đóng chai hoặc dạng xịt là lựa chọn cơ bản để làm sạch. Ưu tiên đầu xịt không chạm trực tiếp vào da."],
-      ["Gạc không dệt", "Gạc sạch dùng một lần giúp thấm khô mà không để lại xơ như bông gòn."],
-      ["Gối có lỗ", "Gối chuyên dụng giảm áp lực lên tai khi ngủ, hữu ích với người có nhiều lỗ xỏ sụn."],
-      ["Hộp bảo quản sạch", "Dùng để giữ sản phẩm và vật dụng chăm sóc tránh bụi bẩn, đặc biệt khi di chuyển."],
-      ["Sản phẩm nào nên tránh", "Tránh cồn, oxy già, tinh dầu, thuốc mỡ đặc và các dung dịch tự pha không kiểm soát được nồng độ."]
-    ]
-  },
-  {
-    slug: "cach-thay-khuyen-an-toan",
-    title: "Cách thay khuyên an toàn sau khi lỗ xỏ lành",
-    category: "Vệ sinh lỗ xỏ",
-    date: "20.05.2025",
-    image: "process.jpg",
-    excerpt: "Sau khi lỗ xỏ ổn định, thay khuyên đúng cách giúp tránh tổn thương và giữ lỗ xỏ khỏe mạnh.",
-    likes: 78,
-    intro: "Thay khuyên lần đầu là bước nên được thực hiện cẩn thận. Nếu vị trí khó quan sát hoặc trang sức có cơ chế khóa đặc biệt, hãy nhờ kỹ thuật viên hỗ trợ.",
-    sections: [
-      ["Xác nhận lỗ xỏ đã lành", "Không còn đau, sưng, tiết dịch và mô ổn định trong một thời gian là những tín hiệu tích cực. Thời gian lành khác nhau theo từng vị trí."],
-      ["Chuẩn bị trang sức", "Chọn kích thước và chất liệu phù hợp, làm sạch tay và bề mặt thao tác. Không dùng trang sức có cạnh sắc hoặc lớp mạ bong tróc."],
-      ["Thay nhẹ nhàng", "Không cố đẩy nếu gặp lực cản. Dừng lại khi có đau hoặc chảy máu và nhờ người có chuyên môn kiểm tra."],
-      ["Theo dõi sau thay", "Vệ sinh nhẹ trong những ngày đầu và theo dõi phản ứng với chất liệu mới."]
-    ]
-  }
+  
 ];
 
 const MANAGED_ARTICLES_KEY = "pd_admin_articles_v1";
@@ -325,6 +140,16 @@ function icon(name) {
   return `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${paths[name] || paths.arrow}</svg>`;
 }
 
+function socialIcon(name) {
+  const icons = {
+    tiktok: '<path d="M15 3c.4 2.2 1.7 3.7 4 4v3.3c-1.5 0-2.8-.5-4-1.3v6.3a5.3 5.3 0 1 1-5.3-5.3c.4 0 .8 0 1.3.1v3.4a2.2 2.2 0 1 0 .7 1.6V3H15Z"></path>',
+    instagram: '<rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.7" r="1"></circle>',
+    facebook: '<path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.2c-.7-.1-1.5-.2-2.4-.2-2.8 0-4.7 1.7-4.7 4.9v2.6H7V13h2.9v9h3.6Z"></path>'
+  };
+  const fill = name === "instagram" ? "none" : "currentColor";
+  return `<svg class="social-icon social-icon-${name}" viewBox="0 0 24 24" fill="${fill}" aria-hidden="true">${icons[name]}</svg>`;
+}
+
 function renderHeader() {
   const nav = [
     ["home", "Trang chủ", "index.html"],
@@ -366,9 +191,9 @@ function renderFooter() {
       <div class="container footer-grid">
         <div class="footer-brand"><img src="${ASSET}logo-transparent.png" alt="Piercing Da Nang"><p>Cung cấp thông tin về các địa điểm xỏ khuyên uy tín, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div>
         <div><h3>Cam kết</h3><p>${icon("check")}Thông tin chính xác, cập nhật thường xuyên</p><p>${icon("check")}Đánh giá khách quan, minh bạch</p><p>${icon("check")}Vì cộng đồng xỏ khuyên an toàn</p></div>
-        <div><h3>Liên hệ</h3><p>${icon("phone")}0936 641 678</p><p>${icon("mail")}piercingdanang@gmail.com</p><p>${icon("pin")}52 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p><nav class="footer-social" aria-label="Mạng xã hội"><a href="https://www.tiktok.com/@_piercing.danang" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.instagram.com/_piercing.danang" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/piercingdanang" target="_blank" rel="noopener noreferrer">Facebook</a></nav></div>
+        <div><h3>Liên hệ</h3><p>${icon("phone")}0813 041 078</p><p>${icon("mail")}piercingdanang@gmail.com</p><p>${icon("pin")}52 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p><nav class="footer-social" aria-label="Mạng xã hội"><a href="https://www.tiktok.com/@_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">${socialIcon("tiktok")}</a><a href="https://www.instagram.com/_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">${socialIcon("instagram")}</a><a href="https://www.facebook.com/piercingdanang" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">${socialIcon("facebook")}</a></nav></div>
       </div>
-      <div class="container footer-bottom"><span>© 2025 Piercing Đà Nẵng. All rights reserved.</span><em>Piercing in Da Nang ♡</em></div>
+      <div class="container footer-bottom"><span>© 2026 Piercing Danang. All rights reserved.</span><em></em></div>
     </footer>`;
 }
 
@@ -388,8 +213,19 @@ function sectionHeading(title, link="", label="Xem tất cả bài viết") {
   return `<div class="section-heading"><h2>${title}</h2>${link ? `<a class="text-link" href="${link}">${label} ${icon("arrow")}</a>` : ""}</div>`;
 }
 
+function articleDateValue(article) {
+  const [day, month, year] = String(article.date || "").split(".").map(Number);
+  return (year || 0) * 10000 + (month || 0) * 100 + (day || 0);
+}
+
+function newestManagedIn(categories) {
+  return managedArticles
+    .filter(article => categories.includes(article.category))
+    .sort((a, b) => articleDateValue(b) - articleDateValue(a))[0];
+}
+
 function hero(title, subtitle, kicker, variant="") {
-  return `<section class="page-hero ${variant}"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">${kicker}</p><h1>${title}</h1><p>${subtitle}</p></div><div class="hero-image"><img src="${ASSET}hero-ear.jpg" alt="Tai đeo nhiều mẫu khuyên bạc"><span>Small piercings<br>Big personality ♡</span></div></div></section>`;
+  return `<section class="page-hero ${variant}"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">${kicker}</p><h1>${title}</h1><p>${subtitle}</p></div><div class="hero-image"><img src="${ASSET}hero-ear.jpg" alt="Tai đeo nhiều mẫu khuyên bạc"><span><br></span></div></div></section>`;
 }
 
 function breadcrumb(items) {
@@ -404,7 +240,7 @@ function renderHome() {
     <section class="home-hero">
       <div class="container home-hero-grid">
         <div class="home-copy"><p class="eyebrow">Khám phá các địa điểm xỏ khuyên tại Đà Nẵng</p><h1>Xỏ khuyên<br>Đà Nẵng<span>✦</span></h1><p>Tìm kiếm các tiệm xỏ khuyên uy tín, khám phá xu hướng mới nhất và trang bị kiến thức, cách chăm sóc lỗ xỏ an toàn, đúng cách.</p></div>
-        <div class="home-photo"><img src="${ASSET}hero-ear.jpg" alt="Mẫu phối nhiều khuyên tai"><span>Small piercings<br>Big personality ♡</span></div>
+        <div class="home-photo"><img src="${ASSET}hero-ear.jpg" alt="Mẫu phối nhiều khuyên tai"></div>
       </div>
     </section>
     <section class="section map-section" id="map-section">
@@ -418,7 +254,6 @@ function renderHome() {
             <label><span>★ Đánh giá</span><select id="mapRating" name="rating"><option value="">Tất cả đánh giá</option><option value="5">Từ 5 sao</option><option value="4.9">Từ 4.9 sao</option></select></label>
             <label><span>${icon("clock")}Giờ mở cửa</span><select id="mapOpen" name="open"><option value="">Tất cả khung giờ</option><option value="morning">Buổi sáng</option><option value="evening">Buổi tối</option></select></label>
             <button class="button" type="submit">Áp dụng ${icon("arrow")}</button>
-            <div class="map-note" id="mapNote">⌖ <em>Google Maps hiển thị các tiệm phù hợp</em></div>
           </form>
         </div>
       </div>
@@ -445,32 +280,41 @@ function renderLocations() {
 }
 
 function renderTrends() {
-  const newArticles = managedArticles.filter(article => article.category === "Xu hướng");
+  const trendArticles = [...new Map(
+    managedArticles
+      .filter(article => article.category === "Xu hướng")
+      .map(article => [article.slug, article])
+  ).values()].slice(0, 3);
+  const relatedArticles = [
+    newestManagedIn(["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"]),
+    newestManagedIn(["Kiến thức"]),
+    newestManagedIn(["Địa điểm", "Kinh nghiệm"])
+  ].filter(Boolean);
   document.getElementById("app").innerHTML = `
     ${hero("Xu hướng <br> xỏ khuyên<br>mới nhất", "Cập nhật những kiểu xỏ khuyên hot nhất hiện nay, cách phối khuyên cá tính và gợi ý phong cách phù hợp với bạn.", "✦ Xu hướng xỏ khuyên", "trend-hero")}
     <section class="section"><div class="container">${breadcrumb([["Xu hướng", "trends.html"]])}
-      <div class="grid two narrow-grid">${[articles[2],articles[3]].map(card).join("")}</div>
-      ${sectionHeading("Khám phá thêm")}
-      <div class="grid two narrow-grid">${[articles[4],articles[6]].map(card).join("")}</div>
-      ${newArticles.length ? `${sectionHeading("Bài viết mới")}<div class="grid two narrow-grid">${newArticles.map(card).join("")}</div>` : ""}
-    </div></section>`;
+      <div class="grid ${trendArticles.length >= 3 ? "three" : "two"}">${trendArticles.map(card).join("")}</div>
+    </div></section>
+    ${relatedArticles.length ? `<section class="section related-band"><div class="container">${sectionHeading("Bài viết liên quan")}<div class="grid ${relatedArticles.length >= 3 ? "three" : "two"}">${relatedArticles.map(card).join("")}</div></div></section>` : ""}`;
 }
 
 function renderKnowledge() {
-  const newArticles = managedArticles.filter(article => ["Kiến thức", "Kinh nghiệm"].includes(article.category));
-  const stages = [
-    ["01", "Giai đoạn chuẩn bị", "Tư vấn - Kiểm tra - Vệ sinh", "prep.jpg", ["Tư vấn vị trí phù hợp với hình dáng khuôn mặt và nhu cầu cá nhân.", "Kiểm tra tình trạng sức khỏe, dị ứng nếu có.", "Vệ sinh vùng da và dụng cụ, đảm bảo vô trùng."], articles[4].slug],
-    ["02", "Giai đoạn thực hiện", "Xỏ khuyên", "process.jpg", ["Thực hiện bởi thợ xỏ chuyên nghiệp, giàu kinh nghiệm.", "Sử dụng dụng cụ vô trùng, đảm bảo an toàn.", "Lựa chọn trang sức chất liệu phù hợp."], articles[5].slug],
-    ["03", "Giai đoạn chăm sóc", "Vệ sinh - Theo dõi - Phục hồi", "hero-ear.jpg", ["Vệ sinh đúng cách theo hướng dẫn.", "Tránh chạm tay, xoay hoặc tháo trang sức.", "Theo dõi tình trạng viêm nhiễm và tái khám nếu cần."], articles[6].slug]
-  ];
+  const knowledgeArticles = [...new Map(
+    managedArticles
+      .filter(article => article.category === "Kiến thức")
+      .map(article => [article.slug, article])
+  ).values()].slice(0, 3);
+  const relatedArticles = [
+    newestManagedIn(["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"]),
+    newestManagedIn(["Xu hướng"]),
+    newestManagedIn(["Địa điểm", "Kinh nghiệm"])
+  ].filter(Boolean);
   document.getElementById("app").innerHTML = `
     ${hero("Xỏ khuyên<br><em>có mấy giai đoạn?</em>", "Từ chuẩn bị - thực hiện - chăm sóc, hiểu đúng quy trình để có trải nghiệm an toàn và kết quả đẹp nhất.", "✦ Kiến thức xỏ khuyên", "knowledge-hero")}
     <section class="section"><div class="container">${breadcrumb([["Kiến thức xỏ khuyên", "knowledge.html"]])}
-      <div class="grid three stage-grid">${stages.map(s=>`<article class="stage-card"><div class="stage-head"><b>${s[0]}</b><div><h3>${s[1]}</h3><p>${s[2]}</p></div></div><img src="${ASSET}${s[3]}" alt="${s[1]}"><ul>${s[4].map(i=>`<li>${icon("check")}${i}</li>`).join("")}</ul><a class="button" href="${articleUrl(s[5])}">Xem chi tiết ${icon("arrow")}</a></article>`).join("")}</div>
-      ${sectionHeading("Bài viết liên quan")}
-      <div class="grid four">${[articles[4],articles[5],articles[6],articles[2]].map(card).join("")}</div>
-      ${newArticles.length ? `${sectionHeading("Bài viết mới")}<div class="grid three">${newArticles.map(card).join("")}</div>` : ""}
-    </div></section>`;
+      <div class="grid ${knowledgeArticles.length >= 3 ? "three" : "two"}">${knowledgeArticles.map(card).join("")}</div>
+    </div></section>
+    ${relatedArticles.length ? `<section class="section related-band"><div class="container">${sectionHeading("Bài viết liên quan")}<div class="grid ${relatedArticles.length >= 3 ? "three" : "two"}">${relatedArticles.map(card).join("")}</div></div></section>` : ""}`;
 }
 
 function renderCare() {
@@ -479,10 +323,9 @@ function renderCare() {
   document.getElementById("app").innerHTML = `
     ${hero("Chăm sóc lỗ xỏ<br>sau khi xỏ khuyên", "Hướng dẫn chi tiết cách chăm sóc lỗ xỏ đúng cách, giúp lỗ xỏ nhanh lành, hạn chế viêm nhiễm và giữ được vẻ đẹp lâu dài.", "Cách chăm sóc", "care-hero")}
     <section class="section care-content"><div class="container">
-      <div class="filter-chips" role="group" aria-label="Lọc bài chăm sóc"><button class="active" data-filter="all">Tất cả</button><button data-filter="Vệ sinh lỗ xỏ">Vệ sinh lỗ xỏ</button><button data-filter="Dấu hiệu cần lưu ý">Dấu hiệu cần lưu ý</button><button data-filter="Sản phẩm chăm sóc">Sản phẩm chăm sóc</button><button data-filter="Cách chăm sóc">Hỏi đáp</button></div>
-      <a class="care-feature" href="${articleUrl(articles[7].slug)}"><img src="${ASSET}hero-ear.jpg" alt="Chăm sóc lỗ xỏ"><div><h2>11 nguyên tắc quan trọng<br>để chăm sóc lỗ xỏ</h2><p>${articles[7].excerpt} Bài viết tổng hợp những nguyên tắc mà bạn không nên bỏ qua.</p><span class="text-link">Đọc bài viết ${icon("arrow")}</span></div></a>
+      <a class="care-feature" href="${articleUrl(articles[7].slug)}"><img src="${ASSET}hero-ear.jpg" alt="Chăm sóc lỗ xỏ"><div><h2>Những kiểu xỏ khuyên <br>được yêu thích hiện nay</h2><p>${articles[7].excerpt} Bài viết tổng hợp những nguyên tắc mà bạn không nên bỏ qua.</p><span class="text-link">Đọc bài viết ${icon("arrow")}</span></div></a>
       ${sectionHeading("Bài viết liên quan", "article.html?slug=11-nguyen-tac-cham-soc-lo-xo")}
-      <div class="grid three care-grid" id="careGrid">${careArticles.map(card).join("")}</div>
+      <div class="grid three care-grid">${careArticles.map(card).join("")}</div>
     </div></section>`;
 }
 
@@ -497,13 +340,18 @@ function renderDirectory(compact = false) {
   const initialOpen = params.get("open") || "";
   const district = params.get("district") || (query ? "" : "Hải Châu");
   const districtLabel = district ? `phường ${district}` : "Đà Nẵng";
+  const locationArticles = [...new Map(
+    managedArticles
+      .filter(article => ["Địa điểm", "Kinh nghiệm"].includes(article.category))
+      .map(article => [article.slug, article])
+  ).values()].slice(0, 3);
   document.getElementById("app").innerHTML = `
     ${compact ? "" : `<section class="search-hero"><div class="container">${breadcrumb([["Địa điểm xỏ khuyên","locations.html"],[district ? `Phường ${district}` : "Toàn Đà Nẵng",""]])}<p class="eyebrow">${icon("pin")} Kết quả tìm kiếm tại</p><h1>${district ? `Phường ${district}` : "Đà Nẵng"}</h1><p>Dưới đây là danh sách các tiệm xỏ khuyên tại ${districtLabel}. Bạn có thể xem thông tin chi tiết, đánh giá và liên hệ trực tiếp với các tiệm để được tư vấn.</p></div><img src="${ASSET}map-danang.jpg" alt="Bản đồ khu vực"></section>`}
     <section class="section search-results ${compact ? "directory-main" : ""}"><div class="container search-layout">
       <aside class="filter-sidebar"><h3>Phường</h3><label>${icon("pin")}<select id="districtSelect"><option value="" ${!district?"selected":""}>Tất cả phường</option>${districts.map(d=>`<option ${district===d?"selected":""}>${d}</option>`).join("")}</select></label><hr><h3>Giờ mở cửa</h3><label><input type="checkbox" name="time" value="morning" ${initialOpen==="morning"?"checked":""}> Sáng (6h - 12h)</label><label><input type="checkbox" name="time" value="afternoon" ${initialOpen==="afternoon"?"checked":""}> Chiều (12h - 18h)</label><label><input type="checkbox" name="time" value="evening" ${initialOpen==="evening"?"checked":""}> Tối (18h - 22h)</label><hr><h3>Đánh giá</h3>${[5,4.9,4.5].map(r=>`<label><input type="checkbox" name="rating" value="${r}" ${initialRating===String(r)?"checked":""}> ${"★".repeat(Math.floor(r))} <span>Từ ${r} sao</span></label>`).join("")}</aside>
       <div class="results-main"><div class="results-top"><h2 id="resultsCount"></h2><label>Sắp xếp theo <select id="sortSelect"><option value="featured">Đánh giá cao nhất</option><option value="rating">Theo điểm số</option><option value="reviews">Nhiều đánh giá nhất</option><option value="name">Tên A-Z</option></select></label></div><div id="shopResults" class="shop-list"></div></div>
     </div></section>
-    <section class="section compact-top"><div class="container">${sectionHeading(`✦ Bài viết liên quan ${district ? `tại phường ${district}` : ""}`, "locations.html")}<div class="grid two">${[...managedArticles.filter(article => ["Địa điểm", "Kinh nghiệm"].includes(article.category)), articles[0],articles[1]].slice(0,2).map(card).join("")}</div></div></section>
+    ${locationArticles.length ? `<section class="section compact-top"><div class="container">${sectionHeading("✦ Bài viết về địa điểm xỏ khuyên")}<div class="grid ${locationArticles.length >= 3 ? "three" : "two"}">${locationArticles.map(card).join("")}</div></div></section>` : ""}
     <div class="shop-modal" id="shopModal" aria-hidden="true">
       <div class="shop-modal-panel" role="dialog" aria-modal="true" aria-label="Chi tiết tiệm xỏ khuyên">
         <button class="icon-button shop-modal-close" id="shopModalClose" aria-label="Đóng chi tiết">${icon("close")}</button>
@@ -693,13 +541,73 @@ function updateGoogleEmbed() {
   if (note) note.innerHTML = `⌖ <em>Google Maps: ${query}</em>`;
 }
 
+function isSectionSubheading(line) {
+  if (!line || line.includes("\t") || line.startsWith("•") || /https?:\/\//i.test(line)) return false;
+  if (/^\d+(?:\.\d+)+\.\s+/.test(line)) return true;
+  if (line.length <= 120 && /[?？]$/.test(line)) return true;
+  if (line.length <= 100 && line.endsWith(":")) return true;
+  return line.length <= 100 && !/[.!?？:;…]$/.test(line);
+}
+
+function escapeArticleHtml(value = "") {
+  return String(value).replace(/[&<>'"]/g, character => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
+  })[character]);
+}
+
+function linkifyArticleText(value = "") {
+  const text = String(value);
+  const urlPattern = /https?:\/\/[^\s]+/gi;
+  let output = "";
+  let lastIndex = 0;
+
+  for (const match of text.matchAll(urlPattern)) {
+    let url = match[0];
+    let suffix = "";
+    while (/[),.;!?]$/.test(url)) {
+      suffix = url.slice(-1) + suffix;
+      url = url.slice(0, -1);
+    }
+    output += escapeArticleHtml(text.slice(lastIndex, match.index));
+    output += `<a class="content-link" href="${escapeArticleHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeArticleHtml(url)}</a>`;
+    output += escapeArticleHtml(suffix);
+    lastIndex = match.index + match[0].length;
+  }
+
+  return output + escapeArticleHtml(text.slice(lastIndex));
+}
+
+function formatSectionHeading(title, index) {
+  const value = String(title || "").trim();
+  if (/^\d+(?:\.\d+)*\.\s+/.test(value) || /^kết luận$/i.test(value)) return value;
+  return `${index + 1}. ${value}`;
+}
+
+function formatSectionContent(text) {
+  return String(text || "")
+    .split(/\n+/)
+    .map(line => line.trim())
+    .filter(Boolean)
+    .map(line => {
+      if (isSectionSubheading(line)) return `<h3>${escapeArticleHtml(line.replace(/:$/, ""))}</h3>`;
+      const labeledLine = !line.startsWith("•") && !line.includes("\t")
+        ? line.match(/^([^:]{3,60}):\s+(.+)$/)
+        : null;
+      if (labeledLine && !/[.!?？;]$/.test(labeledLine[1])) {
+        return `<h3>${escapeArticleHtml(labeledLine[1])}</h3><p>${linkifyArticleText(labeledLine[2])}</p>`;
+      }
+      return `<p>${linkifyArticleText(line)}</p>`;
+    })
+    .join("");
+}
+
 function renderArticle() {
   const slug = document.body.dataset.articleSlug || new URLSearchParams(location.search).get("slug") || articles[7].slug;
   const article = articles.find(a=>a.slug===slug) || articles[7];
   document.title = `${article.title} | Piercing Da Nang`;
   const sections = article.principles
     ? article.principles.map((title,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${i+1}. ${title}</h2><p>${principleText(i)}</p></section>`).join("")
-    : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${i+1}. ${s[0]}</h2><p>${s[1]}</p>${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
+    : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${formatSectionHeading(s[0], i)}</h2>${formatSectionContent(s[1])}${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
   const relatedPool = ["Địa điểm", "Kinh nghiệm"].includes(article.category)
     ? [articles[1], articles[0], articles[6]]
     : [...articles.filter(a=>a.category===article.category), articles[0], articles[6], articles[2]];
@@ -770,15 +678,6 @@ function bindInteractions() {
   overlay?.addEventListener("click",e=>{if(e.target===overlay)setSearch(false);});
   document.addEventListener("keydown",e=>{if(e.key==="Escape")setSearch(false);});
 
-  const careGrid = document.getElementById("careGrid");
-  document.querySelectorAll("[data-filter]").forEach(button=>button.addEventListener("click",()=>{
-    document.querySelectorAll("[data-filter]").forEach(b=>b.classList.remove("active"));
-    button.classList.add("active");
-    const filter = button.dataset.filter;
-    const list = [articles[8],articles[9],articles[10],articles[6],articles[11],articles[7]].filter(a=>filter==="all" || a.category===filter);
-    careGrid.innerHTML = list.map(card).join("");
-  }));
-
   document.getElementById("mapDistrict")?.addEventListener("change", updateGoogleEmbed);
   let mapSearchTimer;
   document.getElementById("mapSearch")?.addEventListener("input", () => {
@@ -792,8 +691,6 @@ function bindInteractions() {
     updateShopResults(districtSelect.value, query);
     const route = page === "locations" ? "locations.html" : "search.html";
     history.replaceState({},"",`${route}?district=${encodeURIComponent(districtSelect.value)}`);
-    const relatedTitle = document.querySelector(".compact-top .section-heading h2");
-    if (relatedTitle) relatedTitle.textContent = districtSelect.value ? `✦ Bài viết liên quan tại phường ${districtSelect.value}` : "✦ Bài viết liên quan tại Đà Nẵng";
   });
   document.getElementById("sortSelect")?.addEventListener("change",()=>updateShopResults(districtSelect.value, query));
   document.querySelectorAll('.filter-sidebar input[type="checkbox"]').forEach(input=>input.addEventListener("change",()=>updateShopResults(districtSelect.value, query)));
@@ -842,7 +739,6 @@ function bindInteractions() {
     }
   }));
 }
-
 renderHeader();
 renderFooter();
 ({home:renderHome,locations:renderLocations,trends:renderTrends,knowledge:renderKnowledge,care:renderCare,search:renderSearch,article:renderArticle}[page] || renderHome)();

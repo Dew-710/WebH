@@ -34,6 +34,60 @@ function escapeHtml(value = "") {
   })[character]);
 }
 
+function linkifyArticleText(value = "") {
+  const text = String(value);
+  const urlPattern = /https?:\/\/[^\s]+/gi;
+  let output = "";
+  let lastIndex = 0;
+
+  for (const match of text.matchAll(urlPattern)) {
+    let url = match[0];
+    let suffix = "";
+    while (/[),.;!?]$/.test(url)) {
+      suffix = url.slice(-1) + suffix;
+      url = url.slice(0, -1);
+    }
+    output += escapeHtml(text.slice(lastIndex, match.index));
+    output += `<a class="content-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url)}</a>`;
+    output += escapeHtml(suffix);
+    lastIndex = match.index + match[0].length;
+  }
+
+  return output + escapeHtml(text.slice(lastIndex));
+}
+
+function isSectionSubheading(line) {
+  if (!line || line.includes("\t") || line.startsWith("•") || /https?:\/\//i.test(line)) return false;
+  if (/^\d+(?:\.\d+)+\.\s+/.test(line)) return true;
+  if (line.length <= 120 && /[?？]$/.test(line)) return true;
+  if (line.length <= 100 && line.endsWith(":")) return true;
+  return line.length <= 100 && !/[.!?？:;…]$/.test(line);
+}
+
+function formatArticleSectionContent(text) {
+  return String(text || "")
+    .split(/\n+/)
+    .map(line => line.trim())
+    .filter(Boolean)
+    .map(line => {
+      if (isSectionSubheading(line)) return `<h3>${escapeHtml(line.replace(/:$/, ""))}</h3>`;
+      const labeledLine = !line.startsWith("•") && !line.includes("\t")
+        ? line.match(/^([^:]{3,60}):\s+(.+)$/)
+        : null;
+      if (labeledLine && !/[.!?？;]$/.test(labeledLine[1])) {
+        return `<h3>${escapeHtml(labeledLine[1])}</h3><p>${linkifyArticleText(labeledLine[2])}</p>`;
+      }
+      return `<p>${linkifyArticleText(line)}</p>`;
+    })
+    .join("\n              ");
+}
+
+function formatArticleSectionHeading(title, index) {
+  const value = String(title || "").trim();
+  if (/^\d+(?:\.\d+)*\.\s+/.test(value) || /^kết luận$/i.test(value)) return value;
+  return `${index + 1}. ${value}`;
+}
+
 function slugify(value = "") {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
     .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 160);
@@ -137,8 +191,8 @@ function buildArticleHtml(article) {
   const image = escapeHtml(article.image || DEFAULT_IMAGE);
   const sections = article.sections.map((section, index) => `
             <section class="blog-section" id="section-${index + 1}">
-              <h2>${index + 1}. ${escapeHtml(section[0])}</h2>
-              <p>${escapeHtml(section[1]).replace(/\n/g, "<br>")}</p>
+              <h2>${escapeHtml(formatArticleSectionHeading(section[0], index))}</h2>
+              ${formatArticleSectionContent(section[1])}
             </section>`).join("");
   return `<!doctype html>
 <html lang="vi">
@@ -153,9 +207,9 @@ function buildArticleHtml(article) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
   <style>
-    body{margin:0;color:#18201d;background:#fbfcf8;font-family:"Nunito",Arial,sans-serif;line-height:1.65}*{box-sizing:border-box}a{color:inherit}.container{width:min(1180px,calc(100% - 48px));margin:auto}.site-header{border-bottom:1px solid #dce1dc;background:#fbfaf6}.nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:235px;max-width:100%}.desktop-nav{display:flex;gap:30px}.desktop-nav a{text-decoration:none;font-size:14px;font-weight:700}.blog-page{padding-top:24px}.breadcrumb{margin-bottom:22px;color:#6f746f;font-size:13px}.blog-layout{display:grid;grid-template-columns:minmax(0,780px) minmax(230px,1fr);gap:64px;padding-bottom:64px}.blog-header h1{margin:0 0 14px;color:#14382f;font-size:52px;line-height:1.08}.blog-header time{color:#6f746f;font-size:13px}.blog-intro{margin:24px 0;color:#4e5e58;font-size:16px}.blog-hero-image{display:block;width:100%;max-height:420px;aspect-ratio:16/7;object-fit:cover}.blog-body{padding-top:18px}.blog-section{margin-bottom:28px}.blog-section h2{margin:0 0 8px;color:#243e36;font-size:30px;line-height:1.15}.blog-section p{margin:0;color:#59645f;font-size:16px}.blog-closing{padding:22px 0;border-top:1px solid #dce1dc;color:#4f5c57}.related-sidebar{align-self:start;padding-top:6px}.related-sidebar h2{font-size:23px}.related-sidebar a{display:block;margin:10px 0;color:#14382f;font-weight:700}.site-footer{padding:34px 0;background:#17201d;color:#f2f2ed}.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:30px}.footer-brand img{width:210px;filter:invert(1) grayscale(1) brightness(2)}.footer-grid p{max-width:580px;margin:0;color:#cbd0cd;font-size:13px}@media(max-width:760px){.container{width:min(100% - 24px,1180px)}.nav-wrap{min-height:70px}.brand img{width:180px}.desktop-nav{display:none}.blog-layout{grid-template-columns:1fr;gap:24px}.blog-header h1{font-size:38px}.blog-section h2{font-size:24px}.related-sidebar{border-top:1px solid #dce1dc}.footer-grid{align-items:flex-start;flex-direction:column}}
+    body{margin:0;color:#18201d;background:#fbfcf8;font-family:"Nunito",Arial,sans-serif;line-height:1.65}*{box-sizing:border-box}a{color:inherit}.container{width:min(1180px,calc(100% - 48px));margin:auto}.site-header{border-bottom:1px solid #dce1dc;background:#fbfaf6}.nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:235px;max-width:100%}.desktop-nav{display:flex;gap:30px}.desktop-nav a{text-decoration:none;font-size:14px;font-weight:700}.blog-page{padding-top:24px}.breadcrumb{margin-bottom:22px;color:#6f746f;font-size:13px}.blog-layout{display:grid;grid-template-columns:minmax(0,780px) minmax(230px,1fr);gap:64px;padding-bottom:64px}.blog-header h1{margin:0 0 14px;color:#14382f;font-size:52px;line-height:1.08}.blog-header time{color:#6f746f;font-size:13px}.blog-intro{margin:24px 0;color:#4e5e58;font-size:16px}.blog-hero-image{display:block;width:100%;max-height:420px;aspect-ratio:16/7;object-fit:cover}.blog-body{padding-top:18px}.blog-section{margin-bottom:28px}.blog-section h2{margin:0 0 8px;color:#243e36;font-size:30px;line-height:1.15}.blog-section h3{margin:18px 0 6px;color:#344b43;font-size:19px;line-height:1.35}.blog-section p{margin:0 0 7px;color:#59645f;font-size:16px}.blog-closing{padding:22px 0;border-top:1px solid #dce1dc;color:#4f5c57}.related-sidebar{align-self:start;padding-top:6px}.related-sidebar h2{font-size:23px}.related-sidebar a{display:block;margin:10px 0;color:#14382f;font-weight:700}.site-footer{padding:34px 0;background:#17201d;color:#f2f2ed}.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:30px}.footer-brand img{width:210px;filter:invert(1) grayscale(1) brightness(2)}.footer-grid p{max-width:580px;margin:0;color:#cbd0cd;font-size:13px}@media(max-width:760px){.container{width:min(100% - 24px,1180px)}.nav-wrap{min-height:70px}.brand img{width:180px}.desktop-nav{display:none}.blog-layout{grid-template-columns:1fr;gap:24px}.blog-header h1{font-size:38px}.blog-section h2{font-size:24px}.blog-section h3{font-size:18px}.related-sidebar{border-top:1px solid #dce1dc}.footer-grid{align-items:flex-start;flex-direction:column}}
   </style>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261129-all-headings">
 </head>
 <body data-page="article" data-article-slug="${escapeHtml(article.slug)}">
   <div id="site-header">
@@ -188,7 +242,7 @@ function buildArticleHtml(article) {
   <script>window.PD_GENERATED_ARTICLES = ${embedded};<\/script>
   <script src="i18n.js"></script>
   <script src="content/generated-articles.js"></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=20261129-all-headings" defer></script>
 </body>
 </html>
 `;
