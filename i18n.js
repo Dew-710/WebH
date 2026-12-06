@@ -67,6 +67,11 @@
     "Phong cách của bạn?": "Your style?",
     "Tìm kiếm tiệm xỏ khuyên phù hợp và bắt đầu hành trình khám phá cá tính riêng tại Đà Nẵng.": "Find the right piercing studio and start expressing your style in Da Nang.",
     "Địa điểm xỏ khuyên": "Piercing studios",
+    "✦ Địa điểm xỏ khuyên": "✦ Piercing studios",
+    "tại Đà Nẵng": "in Da Nang",
+    "Khám phá các tiệm xỏ khuyên uy tín tại Đà Nẵng, xem thông tin, đánh giá và lựa chọn địa chỉ phù hợp với bạn.": "Explore trusted piercing studios in Da Nang, compare details and reviews, and choose the right place for you.",
+    "Bài viết về địa điểm xỏ khuyên": "Studio articles",
+    "✦ Bài viết về địa điểm xỏ khuyên": "✦ Studio articles",
     "Khám phá các địa chỉ xỏ khuyên uy tín tại Đà Nẵng, từ những studio chuyên nghiệp đến các tiệm chất lượng, giúp bạn tìm được nơi phù hợp và an toàn.": "Explore trusted piercing studios in Da Nang and find a place that suits your style and safety needs.",
     "Bài viết liên quan": "Related articles",
     "Xu hướng xỏ khuyên mới nhất": "Latest piercing trends",
@@ -327,6 +332,8 @@
   function translateString(value) {
     const exact = ui[value];
     if (exact) return exact;
+    const caseInsensitiveKey = Object.keys(ui).find(key => key.toLocaleLowerCase() === String(value).toLocaleLowerCase());
+    if (caseInsensitiveKey) return ui[caseInsensitiveKey];
     let match;
     if ((match = value.match(/^(\d+) tiệm xỏ khuyên tại phường (.+)$/))) return `${match[1]} piercing studios in ${match[2]} Ward`;
     if ((match = value.match(/^(\d+) tiệm xỏ khuyên tại Đà Nẵng$/))) return `${match[1]} piercing studios in Da Nang`;

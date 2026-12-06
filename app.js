@@ -64,45 +64,80 @@ const managedArticles = [...managedArticlesBySlug.values()]
 articles.push(...managedArticles);
 
 const shops = [
-  {name:"Dr.Emp Piercing - Cô Giang", district:"Hải Châu", rating:4.9, reviews:396, address:"19/6 Cô Giang, phường Hải Châu", hours:"09:00 - 22:00", phone:"0888 815 539", social:"Dr.Emp Piercing", facebook:"https://www.facebook.com/dremppiercing", maps:"https://maps.app.goo.gl/fr6yWXnkEnZrD7Le7", image:"assets/source-media/image3.jpeg", description:"Cơ sở chuyên xỏ khuyên và cung cấp trang sức piercing, có nhiều vị trí xỏ và tư vấn chăm sóc sau xỏ."},
-  {name:"Pama Piercing", district:"Hải Châu", rating:5.0, reviews:83, address:"11A Trần Bình Trọng, phường Hải Châu", hours:"09:30 - 20:30", phone:"0987 568 192", social:"Xỏ khuyên Đà Nẵng - Pama piercing", facebook:"https://www.facebook.com/pama.piercing", maps:"https://maps.app.goo.gl/aeQxz7HKfwPSbsyo8", image:"assets/source-media/image4.jpeg", description:"Phù hợp với khách muốn bắt đầu xỏ hoặc xây dựng phong cách tai nhiều lỗ theo cấu trúc riêng."},
-  {name:"Beo. Piercing and Toothgems", district:"Hải Châu", rating:5.0, reviews:33, address:"87/2 Nguyễn Văn Linh, phường Hải Châu", hours:"10:00 - 19:30", phone:"0935 769 076", social:"Beo.piercing", facebook:"https://www.facebook.com/beopiercing", maps:"https://maps.app.goo.gl/NwnqUjC8eYBmbeFo6", image:"assets/source-media/image9.jpeg", description:"Địa chỉ kết hợp xỏ khuyên và tooth gems dành cho khách yêu thích phong cách làm đẹp cá tính."},
-  {name:"Tuấn Tattoo Studio", district:"Hải Châu", rating:4.9, reviews:395, address:"101A Nguyễn Chí Thanh, phường Hải Châu", hours:"09:00 - 19:00", phone:"0935 239 539", social:"Tuấn TATTOO - Xăm Hình Nghệ Thuật Đà Nẵng", facebook:"https://www.facebook.com/tuantattoodanang", maps:"https://maps.app.goo.gl/FHoDbeMLA1tfLjBz5", image:"assets/source-media/image10.jpeg", description:"Studio xăm hình nghệ thuật kết hợp piercing tại trung tâm thành phố, có lượng đánh giá lớn."},
-  {name:"Dot Dot Gem", district:"Hải Châu", rating:5.0, reviews:283, address:"25 Nguyễn Văn Linh, phường Hải Châu", hours:"08:30 - 21:00", phone:"0346 086 899", social:"Dot Dot Gem", facebook:"https://www.facebook.com/dotdotgem", maps:"https://maps.app.goo.gl/AMgoDLVSgy7rj4et7", image:"assets/source-media/image15.jpeg", description:"Địa chỉ chuyên về xỏ khuyên và trang sức, phù hợp với phong cách cá nhân và phối tai."},
-  {name:"Bo Piercing", district:"Cẩm Lệ", rating:5.0, reviews:6, address:"K200/30/16 Ông Ích Đường, phường Cẩm Lệ", hours:"10:00 - 23:00", phone:"0905 612 344", social:"Bo piercing - Xỏ Khuyên Đà Nẵng", facebook:"https://www.facebook.com/profile.php?id=100085348746431", maps:"https://maps.app.goo.gl/Y3Ab92n1mwc98USWA", image:"assets/source-media/image18.jpeg", description:"Tiệm tập trung vào dịch vụ piercing từ các vị trí cơ bản đến những kiểu xỏ tạo điểm nhấn."},
-  {name:"Bean TATTOO & PIERCING", district:"Cẩm Lệ", rating:null, reviews:null, address:"11 Đỗ Thúc Tịnh, phường Cẩm Lệ", hours:"08:00 - 20:00", phone:"0905 983 345", social:"Bean Tattoo & Piercing", facebook:"https://www.facebook.com/profile.php?id=61550832030362", maps:"https://maps.app.goo.gl/gU6UkZ7FqaBdPjd1A", image:"assets/source-media/image24.jpeg", description:"Studio kết hợp tattoo và piercing, phù hợp với những người yêu thích phong cách body art."},
-  {name:"Xỏ Khuyên Đà Nẵng | Piercing Da Nang", district:"Thanh Khê", rating:5.0, reviews:45, address:"270 Trần Cao Vân, phường Thanh Khê", hours:"09:00 - 20:00", phone:"0935 724 421", social:"Xỏ Khuyên Đà Nẵng | Da Nang Piercing", facebook:"https://www.facebook.com/DaNangPiercing", maps:"https://maps.app.goo.gl/3CUL1SpcSdmmK41a6", image:"assets/source-media/image25.jpeg", description:"Cơ sở chuyên về xỏ khuyên với nhiều vị trí và mẫu trang sức, phù hợp cả người mới lẫn khách muốn xỏ thêm."},
-  {name:"Rym's House - Xỏ khuyên Đà Nẵng", district:"Thanh Khê", rating:5.0, reviews:85, address:"118 Lý Thái Tổ, phường Thanh Khê", hours:"09:00 - 21:30", phone:"0963 523 716", social:"Rym's House - Xỏ khuyên Y Tế Huế và Đà Nẵng", facebook:"https://www.facebook.com/bamlotaichuanyte", maps:"https://maps.app.goo.gl/yo7cVXUWiBNFR5wr6", image:"assets/source-media/image27.jpeg", description:"Địa chỉ xỏ khuyên và bấm lỗ tai phù hợp với người mới, chú trọng vệ sinh và an toàn."},
-  {name:"X28 Ink - Tattoo - Piercing", district:"Thanh Khê", rating:4.9, reviews:27, address:"31/12 Huỳnh Ngọc Huệ, phường Thanh Khê", hours:"09:00 - 21:00", phone:"0782 115 409", social:"X28 Ink - Tattoo - Piercing cơ sở 1", facebook:"https://www.facebook.com/profile.php?id=61558403788887", maps:"https://maps.app.goo.gl/C67nkZdVo3EvFYCq6", image:"assets/source-media/image30.jpeg", description:"Cơ sở xăm hình và xỏ khuyên, thực hiện nhiều vị trí piercing và tư vấn loại khuyên phù hợp."},
-  {name:"Yotats Tattoo & Piercing", district:"An Khê", rating:4.9, reviews:47, address:"66 Đặng Như Mai, phường An Khê", hours:"Luôn mở cửa", phone:"0336 606 439", social:"Yo Tattoo & Piercing", facebook:"https://www.facebook.com/share/1BvWdh53XG/", maps:"https://maps.app.goo.gl/YpFAQ5QWfJc3W4N47", image:"assets/source-media/image33.jpeg", description:"Địa chỉ body art có dịch vụ piercing dành cho khách muốn tạo điểm nhấn trên tai hoặc cơ thể."},
-  {name:"Bấm lỗ tai / xỏ khuyên y tế tại Đà Nẵng", district:"An Khê", rating:5.0, reviews:7, address:"18 Trường Chinh, phường An Khê", hours:"09:00 - 19:30; Chủ nhật 07:30 - 19:00", phone:"0972 344 239", social:"", facebook:"", maps:"https://maps.app.goo.gl/kaf84gikukZ3RH9u5", image:"assets/source-media/image34.png", description:"Địa chỉ chuyên bấm lỗ tai và xỏ khuyên y tế, phù hợp với khách ưu tiên vệ sinh và an toàn."},
-  {name:"Anh Trọc Xăm - Da Nang Tattoo & Piercing", district:"An Hải", rating:5.0, reviews:56, address:"266/17 Dương Đình Nghệ, phường An Hải", hours:"Luôn mở cửa", phone:"0988 635 638", social:"Anh Trọc Xăm - Da Nang Tattoo & Piercing", facebook:"https://www.facebook.com/share/1CfXCWZeVi/", maps:"https://www.google.com/maps/search/?api=1&query=Anh+Troc+Xam+Da+Nang", image:"assets/source-media/image35.jpeg", description:"Studio tattoo kết hợp piercing, hoạt động 24/7 và phục vụ nhiều nhu cầu xỏ khác nhau."},
-  {name:"Grassi Piercing Da Nang", district:"An Hải", rating:5.0, reviews:38, address:"37-39 Mỹ Khê 1, phường An Hải", hours:"11:00 - 20:00", phone:"0367 541 174", social:"G r a s s i . P i e r c i n g", facebook:"https://www.facebook.com/grassipiercing", maps:"https://www.google.com/maps/search/?api=1&query=Grassi+Piercing+Da+Nang", image:"assets/source-media/image39.jpeg", description:"Studio chuyên sâu vào piercing và trang sức, xây dựng phong cách riêng rõ nét."},
-  {name:"GROT INK - PIERCING STUDIO", district:"Sơn Trà", rating:5.0, reviews:33, address:"286 Bùi Huy Bích, phường Sơn Trà", hours:"07:30 - 22:30", phone:"0937 240 604", social:"Grot Piercing Studio", facebook:"https://www.facebook.com/profile.php?id=61572826952879", maps:"https://maps.app.goo.gl/FwG5Ypn4YkiStawY7", image:"assets/source-media/image42.jpeg", description:"Piercing Studio tập trung vào trải nghiệm xỏ khuyên thay vì kết hợp quá nhiều loại hình dịch vụ."},
-  {name:"Danangink Tattoo & Piercing", district:"Ngũ Hành Sơn", rating:5.0, reviews:372, address:"90 Hói Kiểng 11, phường Ngũ Hành Sơn", hours:"09:00 - 19:00", phone:"039 782 9405", social:"Danangink Tattoo - Tiệm Xăm Đà Nẵng", facebook:"https://www.facebook.com/dananginktattoo/", maps:"https://maps.app.goo.gl/kQ6CDUfcqtoR5KrS7", website:"https://danangtattoo.ink/", image:"assets/source-media/image44.jpeg", description:"Studio tattoo và piercing phục vụ cả khách địa phương lẫn quốc tế, đồng thời xây dựng cộng đồng body art."},
-  {name:"Poseidon Piercing & Body Jewelry", district:"Ngũ Hành Sơn", rating:4.9, reviews:208, address:"63 Trần Khánh Dư, phường Ngũ Hành Sơn", hours:"10:00 - 20:00; cuối tuần đến 21:00", phone:"0927 214 720", social:"Poseidon Piercing & Body Jewelry", facebook:"https://www.facebook.com/Poseidon.piecing.bodyjewelry/", maps:"https://maps.app.goo.gl/z1QnoBo9RH7PZSiQ9", image:"assets/source-media/image46.jpeg", description:"Cơ sở chuyên xỏ khuyên cơ thể và kinh doanh trang sức body jewelry tại khu vực Ngũ Hành Sơn."},
-  {name:"X28 Ink - Tattoo & Piercing", district:"Ngũ Hành Sơn", rating:5.0, reviews:238, address:"69 Phan Tôn, phường Ngũ Hành Sơn", hours:"09:00 - 20:00", phone:"0782 115 409", social:"X28 ink - tattoo & piercing", facebook:"https://www.facebook.com/x28ink/", maps:"https://maps.app.goo.gl/EmfZU9DrigvEmgsk7", image:"assets/source-media/image49.jpeg", description:"Cơ sở thực hiện nhiều kiểu piercing và tư vấn chất liệu khuyên phù hợp để hỗ trợ quá trình lành."},
-  {name:"NYB Piercing & Accessories", district:"Ngũ Hành Sơn", rating:4.8, reviews:39, address:"34 Mỹ An 1, phường Ngũ Hành Sơn", hours:"09:00 - 20:00", phone:"0935 186 156", social:"NYB Piercing & Accessories", facebook:"https://www.facebook.com/p/NYB-PiercingAccesories-61566163592156/", maps:"https://maps.app.goo.gl/DNUdFPu2TuWsWysB9", image:"assets/source-media/image52.jpeg", description:"Cơ sở chuyên xỏ khuyên và phụ kiện, dùng kim riêng cho mỗi khách và có hướng dẫn chăm sóc sau xỏ."},
-  {name:"Dragon City Ink Tattoo & Piercing Studio", district:"Ngũ Hành Sơn", rating:5.0, reviews:462, address:"37-39 An Thượng 32, phường Ngũ Hành Sơn", hours:"10:00 - 20:00", phone:"0867 916 880", social:"Dragon City Ink", facebook:"https://www.facebook.com/share/19aCwstabG/", maps:"https://maps.app.goo.gl/Hc4r6uddDqjmHn5g6", image:"assets/source-media/image55.jpeg", description:"Cơ sở xăm hình nghệ thuật và xỏ khuyên cơ thể có nhiều đánh giá tích cực trên nền tảng địa điểm."},
-  {name:"Nâu Xỏ Khuyên", district:"Hòa Khánh", rating:5.0, reviews:11, address:"260 Tô Hiệu, phường Hòa Khánh", hours:"09:30 - 21:00", phone:"0905 081 644", social:"Nâu xỏ khuyên", facebook:"https://www.facebook.com/p/N%C3%A2u-x%E1%BB%8F-khuy%C3%AAn-61563602769688/", maps:"https://maps.app.goo.gl/Ae21TQfQqTKChFiS6", image:"assets/source-media/image58.jpeg", description:"Tiệm sử dụng kim y tế một lần, trang sức titanium F136 và tư vấn chăm sóc cho cả khách mới."},
-  {name:"HiTattoo & Piercing Studio", district:"Hòa Khánh", rating:5.0, reviews:8, address:"62 Ngô Thì Nhậm, phường Hòa Khánh", hours:"09:00 - 21:00", phone:"0763 396 944", social:"", facebook:"", maps:"https://maps.app.goo.gl/5ZmkG34hXz3CCz427", image:"assets/source-media/image61.png", description:"Cơ sở xỏ khuyên và xăm hình chú trọng vệ sinh, dùng kim một lần và tư vấn theo cấu trúc tai."},
-  {name:"Dr.Emp Piercing - Núi Thành", district:"Hòa Cường", rating:4.9, reviews:1224, address:"186 Núi Thành, phường Hòa Cường", hours:"09:00 - 22:00", phone:"0866 999 961", social:"Dr.Emp Piercing", facebook:"https://www.facebook.com/share/19TYKkjvXb/", maps:"https://share.google/uudcyC1LEnxdh0m2T", image:"assets/source-media/image65.jpeg", description:"Cơ sở chuyên xỏ khuyên và trang sức với nhiều vị trí trên tai, mũi, môi, lưỡi và rốn."},
-  {name:"Ron Tattoo Studio", district:"Hòa Cường", rating:5.0, reviews:41, address:"33 Hóa Quê Trung, phường Hòa Cường", hours:"Mở cả ngày", phone:"0935 432 844", social:"Xăm Hình Nghệ Thuật Đà Nẵng - Ron Tattoo Studio", facebook:"https://www.facebook.com/share/1D1mBpGws3/", maps:"https://share.google/yBIotPdB8doAAoOqp", image:"assets/source-media/image68.jpeg", description:"Cơ sở xăm hình nghệ thuật và xỏ khuyên, phục vụ khách muốn kết hợp nhiều loại hình body art."},
-  {name:"Win.ink Tattoo - Xăm Hình, Xỏ Khuyên Đà Nẵng", district:"Hòa Cường", rating:5.0, reviews:52, address:"49 Dương Bá Trạc, phường Hòa Cường", hours:"09:00 - 20:00", phone:"0779 191 198", social:"Win.ink Tattoo", facebook:"https://www.facebook.com/share/1BqsFCRi9G/", maps:"https://share.google/b4bWO2y7yFwXmfpeM", image:"assets/source-media/image71.jpeg", description:"Studio kết hợp xăm hình và xỏ khuyên ở nhiều vị trí trên tai và cơ thể."},
-  {name:"Stella Tattoo & Piercing", district:"Hòa Cường", rating:5.0, reviews:20, address:"610 Núi Thành, phường Hòa Cường", hours:"09:00 - 21:00", phone:"0963 306 847", social:"Stella Tattoo & Piercing", facebook:"https://www.facebook.com/share/1BfbnZMUNm/", maps:"https://share.google/SFkWQ2GkO5h4bfEgg", image:"assets/source-media/image74.jpeg", description:"Studio kết hợp tattoo và piercing, phù hợp với khách muốn tìm cả hai dịch vụ tại cùng một địa chỉ."}
+  {name:"Dr.Emp Piercing - Cô Giang", district:"Hải Châu", rating:4.9, reviews:396, address:"19/6 Cô Giang, phường Hải Châu", hours:"09:00 - 22:00", phone:"0888 815 539", social:"Dr.Emp Piercing", facebook:"https://www.facebook.com/dremppiercing", maps:"https://maps.app.goo.gl/fr6yWXnkEnZrD7Le7", image:"assets/source-media/image3.jpeg", description:"Dr.Emp Piercing là cơ sở chuyên xỏ khuyên và cung cấp trang sức piercing tại khu vực Hải Châu, Đà Nẵng. Tiệm tập trung vào các dịch vụ xỏ khuyên với nhiều vị trí khác nhau, đồng thời cung cấp các mẫu trang sức phù hợp với từng kiểu xỏ. Dr.Emp cũng được nhiều khách hàng lựa chọn nhờ đội ngũ kỹ thuật viên có kinh nghiệm và tư vấn về vị trí xỏ, cách chăm sóc sau khi xỏ."},
+  {name:"Pama Piercing", district:"Hải Châu", rating:5.0, reviews:83, address:"11A Trần Bình Trọng, phường Hải Châu", hours:"09:30 - 20:30", phone:"0987 568 192", social:"Xỏ khuyên Đà Nẵng - Pama piercing", facebook:"https://www.facebook.com/pama.piercing", maps:"https://maps.app.goo.gl/aeQxz7HKfwPSbsyo8", image:"assets/source-media/image4.jpeg", description:"Pama Piercing phù hợp với những khách hàng muốn bắt đầu xỏ hoặc xây dựng phong cách tai nhiều lỗ. Tiệm cung cấp nhiều lựa chọn vị trí xỏ và trang sức piercing, đồng thời tư vấn cách lựa chọn kiểu xỏ sao cho phù hợp với cấu trúc tai và phong cách cá nhân. Không gian và cách phục vụ hướng đến trải nghiệm riêng cho từng khách hàng trong quá trình thực hiện."},
+  {name:"Beo. Piercing and Toothgems", district:"Hải Châu", rating:5.0, reviews:33, address:"87/2 Nguyễn Văn Linh, phường Hải Châu", hours:"10:00 - 19:30", phone:"0935 769 076", social:"Beo.piercing", facebook:"https://www.facebook.com/beopiercing", maps:"https://maps.app.goo.gl/NwnqUjC8eYBmbeFo6", image:"assets/source-media/image9.jpeg", description:"Beo Piercing and Toothgems là địa chỉ kết hợp xỏ khuyên và tooth gems tại khu vực Hải Châu, Đà Nẵng. Tiệm phù hợp với những khách hàng yêu thích phong cách làm đẹp cá tính và muốn tạo điểm nhấn thông qua trang sức trên tai hoặc tooth gems. Với nhiều lựa chọn về kiểu xỏ và phụ kiện, Beo hướng đến việc giúp khách hàng xây dựng phong cách riêng thay vì chỉ thực hiện một vị trí xỏ đơn lẻ."},
+  {name:"Tuấn Tattoo Studio", district:"Hải Châu", rating:4.9, reviews:395, address:"101A Nguyễn Chí Thanh, phường Hải Châu", hours:"09:00 - 19:00", phone:"0935 239 539", social:"Tuấn TATTOO - Xăm Hình Nghệ Thuật Đà Nẵng", facebook:"https://www.facebook.com/tuantattoodanang", maps:"https://maps.app.goo.gl/FHoDbeMLA1tfLjBz5", image:"assets/source-media/image10.jpeg", description:"Tuấn Tattoo Studio là một cơ sở xăm hình nghệ thuật kết hợp dịch vụ xỏ khuyên tại trung tâm Hải Châu, Đà Nẵng. Tiệm phù hợp với khách hàng yêu thích nghệ thuật cơ thể và muốn lựa chọn giữa tattoo, piercing hoặc kết hợp cả hai để tạo dấu ấn cá nhân. Với lượng đánh giá lớn trên Google, Tuấn Tattoo Studio là một trong những địa chỉ được nhiều khách hàng tìm đến khi có nhu cầu về các dịch vụ tattoo và piercing tại khu vực trung tâm thành phố."},
+  {name:"Dot Dot Gem", district:"Hải Châu", rating:5.0, reviews:283, address:"25 Nguyễn Văn Linh, phường Hải Châu", hours:"08:30 - 21:00", phone:"0346 086 899", social:"Dot Dot Gem", facebook:"https://www.facebook.com/dotdotgem", maps:"https://maps.app.goo.gl/AMgoDLVSgy7rj4et7", image:"assets/source-media/image15.jpeg", description:"Đây là địa chỉ chuyên về xỏ khuyên và trang sức piercing tại phường Hải Châu, Đà Nẵng. Tiệm phù hợp với những khách hàng yêu thích phong cách cá nhân và muốn tạo điểm nhấn cho diện mạo thông qua các kiểu xỏ tai, xỏ khuyên kết hợp cùng trang sức. Với số lượng đánh giá khá lớn và mức đánh giá cao, Dot Dot Gem là một địa chỉ được nhiều khách hàng quan tâm khi tìm kiếm dịch vụ piercing tại khu vực trung tâm Đà Nẵng."},
+  {name:"Bo Piercing", district:"Cẩm Lệ", rating:5.0, reviews:6, address:"K200/30/16 Ông Ích Đường, phường Cẩm Lệ", hours:"10:00 - 23:00", phone:"0905 612 344", social:"Bo piercing - Xỏ Khuyên Đà Nẵng", facebook:"https://www.facebook.com/profile.php?id=100085348746431", maps:"https://maps.app.goo.gl/Y3Ab92n1mwc98USWA", image:"assets/source-media/image18.jpeg", description:"Bo Piercing phù hợp với những khách hàng muốn thực hiện các kiểu xỏ và lựa chọn trang sức theo phong cách cá nhân. Tiệm tập trung vào dịch vụ piercing, từ những vị trí xỏ cơ bản đến các kiểu xỏ tạo điểm nhấn cho tai. Với thời gian hoạt động kéo dài trong ngày, Bo Piercing cũng thuận tiện cho khách hàng sắp xếp lịch đến thực hiện dịch vụ."},
+  {name:"Bean TATTOO & PIERCING", district:"Cẩm Lệ", rating:null, reviews:null, address:"11 Đỗ Thúc Tịnh, phường Cẩm Lệ", hours:"08:00 - 20:00", phone:"0905 983 345", social:"Bean Tattoo & Piercing", facebook:"https://www.facebook.com/profile.php?id=61550832030362", maps:"https://maps.app.goo.gl/gU6UkZ7FqaBdPjd1A", image:"assets/source-media/image24.jpeg", description:"Bean TATTOO & PIERCING là một tiệm sử dụng mô hình kết hợp tattoo và piercing, phù hợp với những người yêu thích phong cách body art. Nếu piercing là nhu cầu chính, khách hàng có thể trao đổi trước với tiệm về vị trí xỏ và mẫu trang sức mong muốn để có lựa chọn phù hợp."},
+  {name:"Xỏ Khuyên Đà Nẵng | Piercing Da Nang", district:"Thanh Khê", rating:5.0, reviews:45, address:"270 Trần Cao Vân, phường Thanh Khê", hours:"09:00 - 20:00", phone:"0935 724 421", social:"Xỏ Khuyên Đà Nẵng | Da Nang Piercing", facebook:"https://www.facebook.com/DaNangPiercing", maps:"https://maps.app.goo.gl/3CUL1SpcSdmmK41a6", image:"assets/source-media/image25.jpeg", description:"Đây là cơ sở chuyên về xỏ khuyên tại phường Thanh Khê, Đà Nẵng. Tiệm cung cấp các dịch vụ xỏ ở nhiều vị trí khác nhau, phù hợp cả với người mới bắt đầu và khách hàng muốn thực hiện thêm nhiều lỗ xỏ. Ngoài lựa chọn vị trí, khách hàng còn có thể tham khảo các mẫu trang sức piercing để kết hợp thành nhiều kiểu dáng khác nhau. Đây là địa chỉ phù hợp với những người muốn tập trung vào trải nghiệm xỏ và xây dựng phong cách tai cá nhân."},
+  {name:"Rym's House - Xỏ khuyên Đà Nẵng", district:"Thanh Khê", rating:5.0, reviews:85, address:"118 Lý Thái Tổ, phường Thanh Khê", hours:"09:00 - 21:30", phone:"0963 523 716", social:"Rym's House - Xỏ khuyên Y Tế Huế và Đà Nẵng", facebook:"https://www.facebook.com/bamlotaichuanyte", maps:"https://maps.app.goo.gl/yo7cVXUWiBNFR5wr6", image:"assets/source-media/image27.jpeg", description:"Rym's House tạo dấu ấn với định hướng xỏ khuyên và bấm lỗ tai, trong đó yếu tố an toàn được thể hiện ngay từ tên gọi Facebook của tiệm với cụm từ “Xỏ khuyên Y tế”. Đây là lựa chọn phù hợp cho những người còn khá mới với piercing hoặc đang tìm hiểu về hình thức bấm lỗ tai."},
+  {name:"X28 Ink - Tattoo - Piercing", district:"Thanh Khê", rating:4.9, reviews:27, address:"31/12 Huỳnh Ngọc Huệ, phường Thanh Khê", hours:"09:00 - 21:00", phone:"0782 115 409", social:"X28 Ink - Tattoo - Piercing cơ sở 1", facebook:"https://www.facebook.com/profile.php?id=61558403788887", maps:"https://maps.app.goo.gl/C67nkZdVo3EvFYCq6", image:"assets/source-media/image30.jpeg", description:"X28 Ink - Tattoo & Piercing là cơ sở xăm hình và xỏ khuyên tại phường Thanh Khê, Đà Nẵng. Tiệm thực hiện nhiều kiểu piercing ở các vị trí khác nhau và cung cấp trang sức để kết hợp với từng lỗ xỏ. X28 cũng tư vấn khách hàng lựa chọn vị trí và loại khuyên phù hợp với nhu cầu sử dụng."},
+  {name:"Yotats Tattoo & Piercing", district:"An Khê", rating:4.9, reviews:47, address:"66 Đặng Như Mai, phường An Khê", hours:"Luôn mở cửa", phone:"0336 606 439", social:"Yo Tattoo & Piercing", facebook:"https://www.facebook.com/share/1BvWdh53XG/", maps:"https://maps.app.goo.gl/YpFAQ5QWfJc3W4N47", image:"assets/source-media/image33.jpeg", description:"Yotats Tattoo & Piercing là một địa chỉ có thể tham khảo nếu bạn đang tìm dịch vụ xỏ khuyên tại phường An Khê. Tiệm theo phong cách body art, trong đó piercing là một lựa chọn dành cho khách hàng muốn tạo điểm nhấn trên tai hoặc bổ sung thêm các vị trí xỏ."},
+  {name:"Bấm lỗ tai / xỏ khuyên y tế tại Đà Nẵng", district:"An Khê", rating:5.0, reviews:7, address:"18 Trường Chinh, phường An Khê", hours:"09:00 - 19:30; Chủ nhật 07:30 - 19:00", phone:"0972 344 239", social:"", facebook:"", maps:"https://maps.app.goo.gl/kaf84gikukZ3RH9u5", image:"assets/source-media/image34.png", description:"Đây là địa chỉ chuyên về bấm lỗ tai và xỏ khuyên y tế tại khu vực An Khê. Tiệm phù hợp với những khách hàng ưu tiên hình thức xỏ đơn giản và quan tâm đến yếu tố vệ sinh, an toàn trong quá trình thực hiện. Địa điểm hiện có đánh giá tốt trên Google và tập trung vào dịch vụ bấm/xỏ tai."},
+  {name:"Anh Trọc Xăm - Da Nang Tattoo & Piercing", district:"An Hải", rating:5.0, reviews:56, address:"266/17 Dương Đình Nghệ, phường An Hải", hours:"Luôn mở cửa", phone:"0988 635 638", social:"Anh Trọc Xăm - Da Nang Tattoo & Piercing", facebook:"https://www.facebook.com/share/1CfXCWZeVi/", maps:"https://www.google.com/maps/search/?api=1&query=Anh+Troc+Xam+Da+Nang", image:"assets/source-media/image35.jpeg", description:"Anh Trọc Xăm - Da Nang Tattoo & Piercing là một studio chuyên tattoo kết hợp piercing tại phường An Hải, Đà Nẵng. Bên cạnh các dịch vụ xăm hình, tiệm còn thực hiện xỏ khuyên cho nhiều nhu cầu khác nhau, từ những kiểu xỏ cơ bản đến các vị trí tạo điểm nhấn trên tai và cơ thể. Điểm đáng chú ý của tiệm là thời gian hoạt động 24/7, thuận tiện cho khách hàng muốn xỏ khuyên vào nhiều khung giờ khác nhau."},
+  {name:"Grassi Piercing Da Nang", district:"An Hải", rating:5.0, reviews:38, address:"37-39 Mỹ Khê 1, phường An Hải", hours:"11:00 - 20:00", phone:"0367 541 174", social:"G r a s s i . P i e r c i n g", facebook:"https://www.facebook.com/grassipiercing", maps:"https://www.google.com/maps/search/?api=1&query=Grassi+Piercing+Da+Nang", image:"assets/source-media/image39.jpeg", description:"Grassi Piercing Da Nang là cơ sở tập trung chuyên sâu vào lĩnh vực piercing. Không đi theo mô hình tattoo kết hợp nhiều dịch vụ, Grassi xây dựng hình ảnh riêng xoay quanh xỏ khuyên và trang sức piercing, từ đó tạo nên dấu ấn khá rõ khi nhắc đến các địa chỉ chuyên piercing tại Đà Nẵng."},
+  {name:"GROT INK - PIERCING STUDIO", district:"Sơn Trà", rating:5.0, reviews:33, address:"286 Bùi Huy Bích, phường Sơn Trà", hours:"07:30 - 22:30", phone:"0937 240 604", social:"Grot Piercing Studio", facebook:"https://www.facebook.com/profile.php?id=61572826952879", maps:"https://maps.app.goo.gl/FwG5Ypn4YkiStawY7", image:"assets/source-media/image42.jpeg", description:"GROT INK - PIERCING STUDIO là một địa chỉ chuyên về xỏ khuyên và piercing. Điểm đáng chú ý của GROT INK nằm ở định hướng hoạt động khá rõ ràng với mô hình Piercing Studio, tập trung vào trải nghiệm xỏ khuyên thay vì đặt piercing bên cạnh nhiều loại hình dịch vụ khác."},
+  {name:"Danangink Tattoo & Piercing", district:"Ngũ Hành Sơn", rating:5.0, reviews:372, address:"90 Hói Kiểng 11, phường Ngũ Hành Sơn", hours:"09:00 - 19:00", phone:"039 782 9405", social:"Danangink Tattoo - Tiệm Xăm Đà Nẵng", facebook:"https://www.facebook.com/dananginktattoo/", maps:"https://maps.app.goo.gl/kQ6CDUfcqtoR5KrS7", website:"https://danangtattoo.ink/", image:"assets/source-media/image44.jpeg", description:"Danangink Tattoo & Piercing là một studio xăm hình và xỏ khuyên tại Ngũ Hành Sơn, Đà Nẵng, hoạt động với định hướng kết hợp dịch vụ, đào tạo và xây dựng cộng đồng yêu thích nghệ thuật tattoo. Studio giới thiệu mình là địa điểm phục vụ cả khách địa phương lẫn khách quốc tế, với nhiều nghệ sĩ theo các phong cách khác nhau và mức giá hướng đến tính dễ tiếp cận."},
+  {name:"Poseidon Piercing & Body Jewelry", district:"Ngũ Hành Sơn", rating:4.9, reviews:208, address:"63 Trần Khánh Dư, phường Ngũ Hành Sơn", hours:"10:00 - 20:00; cuối tuần đến 21:00", phone:"0927 214 720", social:"Poseidon Piercing & Body Jewelry", facebook:"https://www.facebook.com/Poseidon.piecing.bodyjewelry/", maps:"https://maps.app.goo.gl/z1QnoBo9RH7PZSiQ9", image:"assets/source-media/image46.jpeg", description:"Poseidon Piercing & Body Jewelry là một cơ sở chuyên xỏ khuyên cơ thể và kinh doanh trang sức body jewelry tại khu vực Ngũ Hành Sơn, Đà Nẵng. Cửa hàng được biết đến như một trong những địa chỉ dành cho người yêu thích piercing và được nhiều danh sách tổng hợp về các tiệm xỏ khuyên uy tín ở Đà Nẵng nhắc đến."},
+  {name:"X28 Ink - Tattoo & Piercing", district:"Ngũ Hành Sơn", rating:5.0, reviews:238, address:"69 Phan Tôn, phường Ngũ Hành Sơn", hours:"09:00 - 20:00", phone:"0782 115 409", social:"X28 ink - tattoo & piercing", facebook:"https://www.facebook.com/x28ink/", maps:"https://maps.app.goo.gl/EmfZU9DrigvEmgsk7", image:"assets/source-media/image49.jpeg", description:"X28 ink - Tattoo & Piercing là cơ sở chuyên xăm hình và xỏ khuyên tại Ngũ Hành Sơn, Đà Nẵng. Tiệm thực hiện nhiều kiểu piercing như xỏ dái tai, double lobe, nostril, labret và các vị trí khác. X28 cũng tư vấn khách hàng lựa chọn chất liệu khuyên phù hợp để hỗ trợ quá trình lành lỗ xỏ."},
+  {name:"NYB Piercing & Accessories", district:"Ngũ Hành Sơn", rating:4.8, reviews:39, address:"34 Mỹ An 1, phường Ngũ Hành Sơn", hours:"09:00 - 20:00", phone:"0935 186 156", social:"NYB Piercing & Accessories", facebook:"https://www.facebook.com/p/NYB-PiercingAccesories-61566163592156/", maps:"https://maps.app.goo.gl/DNUdFPu2TuWsWysB9", image:"assets/source-media/image52.jpeg", description:"NYB Piercing & Accessories là cơ sở chuyên xỏ khuyên và cung cấp phụ kiện trang sức piercing tại khu vực Ngũ Hành Sơn, Đà Nẵng. Tiệm được biết đến với đội ngũ kỹ thuật viên có kinh nghiệm và có tư vấn về vị trí xỏ cũng như cách chăm sóc sau khi xỏ. NYB cũng được giới thiệu là sử dụng một kim riêng cho mỗi khách hàng nhằm đảm bảo vệ sinh và hạn chế nguy cơ nhiễm trùng."},
+  {name:"Dragon City Ink Tattoo & Piercing Studio", district:"Ngũ Hành Sơn", rating:5.0, reviews:462, address:"37-39 An Thượng 32, phường Ngũ Hành Sơn", hours:"10:00 - 20:00", phone:"0867 916 880", social:"Dragon City Ink", facebook:"https://www.facebook.com/share/19aCwstabG/", maps:"https://maps.app.goo.gl/Hc4r6uddDqjmHn5g6", image:"assets/source-media/image55.jpeg", description:"Dragon City Ink Tattoo & Piercing Studio là một cơ sở chuyên xăm hình nghệ thuật và xỏ khuyên cơ thể tại khu vực Ngũ Hành Sơn, Đà Nẵng. Tiệm được nhiều khách hàng lựa chọn nhờ có kinh nghiệm trong lĩnh vực tattoo và piercing, đồng thời nhận được nhiều đánh giá tích cực trên các nền tảng địa điểm."},
+  {name:"Nâu Xỏ Khuyên", district:"Hòa Khánh", rating:5.0, reviews:11, address:"260 Tô Hiệu, phường Hòa Khánh", hours:"09:30 - 21:00", phone:"0905 081 644", social:"Nâu xỏ khuyên", facebook:"https://www.facebook.com/p/N%C3%A2u-x%E1%BB%8F-khuy%C3%AAn-61563602769688/", maps:"https://maps.app.goo.gl/Ae21TQfQqTKChFiS6", image:"assets/source-media/image58.jpeg", description:"Nâu Xỏ Khuyên là một tiệm chuyên xỏ khuyên và cung cấp trang sức piercing tại khu vực Hòa Khánh, Đà Nẵng. Tiệm được giới thiệu với quy trình xỏ theo tiêu chuẩn APP, sử dụng kim y tế dùng một lần và các loại trang sức như titanium F136. Nâu cũng tư vấn vị trí xỏ và hướng dẫn chăm sóc sau khi xỏ, phù hợp với cả khách mới xỏ lần đầu."},
+  {name:"HiTattoo & Piercing Studio", district:"Hòa Khánh", rating:5.0, reviews:8, address:"62 Ngô Thì Nhậm, phường Hòa Khánh", hours:"09:00 - 21:00", phone:"0763 396 944", social:"", facebook:"", maps:"https://maps.app.goo.gl/5ZmkG34hXz3CCz427", image:"assets/source-media/image61.png", description:"HiTattoo & Piercing Studio là cơ sở chuyên xỏ khuyên và xăm hình nghệ thuật tại Hòa Khánh, Đà Nẵng. Tiệm được giới thiệu là chú trọng đến quy trình vệ sinh, sử dụng kim xỏ dùng một lần và tư vấn vị trí xỏ phù hợp với cấu trúc tai. Sau khi xỏ, khách hàng cũng được hướng dẫn cách chăm sóc để hạn chế viêm nhiễm và giúp lỗ xỏ nhanh lành."},
+  {name:"Dr.Emp Piercing - Núi Thành", district:"Hòa Cường", rating:4.9, reviews:1224, address:"186 Núi Thành, phường Hòa Cường", hours:"09:00 - 22:00", phone:"0866 999 961", social:"Dr.Emp Piercing", facebook:"https://www.facebook.com/share/19TYKkjvXb/", maps:"https://share.google/uudcyC1LEnxdh0m2T", image:"assets/source-media/image65.jpeg", description:"Dr.Emp Piercing là cơ sở chuyên xỏ khuyên và kinh doanh trang sức, phụ kiện piercing tại phường Hòa Cường, Đà Nẵng. Dịch vụ tại đây không chỉ giới hạn ở các vị trí trên tai mà còn có những kiểu xỏ như lỗ mũi, môi, lưỡi, rốn. Bên cạnh việc cung cấp dịch vụ piercing, Dr.Emp cũng xây dựng hình ảnh thương hiệu khá rõ ràng với tên gọi gắn trực tiếp với lĩnh vực xỏ khuyên."},
+  {name:"Ron Tattoo Studio", district:"Hòa Cường", rating:5.0, reviews:41, address:"33 Hóa Quê Trung, phường Hòa Cường", hours:"Mở cả ngày", phone:"0935 432 844", social:"Xăm Hình Nghệ Thuật Đà Nẵng - Ron Tattoo Studio", facebook:"https://www.facebook.com/share/1D1mBpGws3/", maps:"https://share.google/yBIotPdB8doAAoOqp", image:"assets/source-media/image68.jpeg", description:"Ron Tattoo Studio là cơ sở hoạt động trong lĩnh vực xăm hình nghệ thuật và xỏ khuyên. Nếu tattoo là một phần nổi bật trong tên gọi của tiệm thì piercing cũng được duy trì như một dịch vụ dành cho khách hàng muốn thực hiện các kiểu xỏ khuyên tại cùng một studio."},
+  {name:"Win.ink Tattoo - Xăm Hình, Xỏ Khuyên Đà Nẵng", district:"Hòa Cường", rating:5.0, reviews:52, address:"49 Dương Bá Trạc, phường Hòa Cường", hours:"09:00 - 20:00", phone:"0779 191 198", social:"Win.ink Tattoo", facebook:"https://www.facebook.com/share/1BqsFCRi9G/", maps:"https://share.google/b4bWO2y7yFwXmfpeM", image:"assets/source-media/image71.jpeg", description:"Win.ink Tattoo là studio kết hợp xăm hình và xỏ khuyên. Với dịch vụ piercing, tiệm thực hiện các kiểu xỏ ở nhiều vị trí trên tai và cơ thể, đồng thời kết hợp lựa chọn trang sức để hoàn thiện phần xỏ theo nhu cầu của khách hàng."},
+  {name:"Stella Tattoo & Piercing", district:"Hòa Cường", rating:5.0, reviews:20, address:"610 Núi Thành, phường Hòa Cường", hours:"09:00 - 21:00", phone:"0963 306 847", social:"Stella Tattoo & Piercing", facebook:"https://www.facebook.com/share/1BfbnZMUNm/", maps:"https://share.google/SFkWQ2GkO5h4bfEgg", image:"assets/source-media/image74.jpeg", description:"Stella Tattoo & Piercing là studio kết hợp tattoo và piercing. Phần piercing của tiệm đáp ứng nhu cầu xỏ khuyên như một hình thức làm đẹp và body art, trong khi tattoo là dịch vụ song song được thể hiện ngay trong tên thương hiệu. Đây là lựa chọn phù hợp với những khách hàng muốn tìm một studio có cả xăm hình và xỏ khuyên thay vì chỉ chuyên một loại hình dịch vụ."}
 ];
 
 const districts = ["Hải Châu", "Cẩm Lệ", "Thanh Khê", "An Khê", "An Hải", "Sơn Trà", "Ngũ Hành Sơn", "Hòa Khánh", "Hòa Cường"];
 const i18n = window.PD_I18N;
 const t = value => i18n?.t(value) || value;
+const ENGLISH_ARTICLE_ALIASES = {
+  "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi": "cach-cham-soc-lo-xo-dung-cach",
+  "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay": "5-kieu-xo-duoc-yeu-thich",
+  "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu": "cach-cham-soc-lo-xo-dung-cach",
+  "lo-xo-khuyen-bi-chay-mau-khi-nao-can-luu-y": "dau-hieu-lo-xo-nhiem-trung",
+  "lo-xo-khuyen-co-mui-hoi-nguyen-nhan-va-cach-xu-ly": "ve-sinh-lo-xo-dung-cach",
+  "nhung-kieu-xo-khuyen-tai-duoc-yeu-thich-hien-nay": "5-kieu-xo-duoc-yeu-thich",
+  "phong-cach-xo-khuyen-dep-goi-y-cach-phoi-khuyen-ca-tinh": "xu-huong-xo-tai-nhieu-lo",
+  "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin": "kinh-nghiem-chon-tiem-xo-khuyen",
+  "tiem-xo-khuyen-gan-day-o-da-nang-cach-tim-dia-chi-phu-hop-va-an-toan": "top-tiem-xo-khuyen-hai-chau",
+  "xo-khuyen-co-can-kieng-gi-khong-nhung-dieu-can-luu-y-sau-khi-xo": "quy-trinh-xo-khuyen-an-toan",
+  "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo": "cach-cham-soc-lo-xo-dung-cach",
+  "xo-khuyen-hay-bam-khuyen-dau-hon-nhung-dieu-ban-nen-biet": "quy-trinh-xo-khuyen-an-toan",
+  "xo-khuyen-kieng-ruou-bia-bao-lau-nhung-luu-y-sau-khi-xo-khuyen": "cach-cham-soc-lo-xo-dung-cach",
+  "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc": "cach-cham-soc-lo-xo-dung-cach",
+  "dia-diem-xo-khuyen-da-nang-goi-y-cac-tiem-xo-khuyen-dang-tham-khao": "top-tiem-xo-khuyen-hai-chau"
+};
+const ENGLISH_ARTICLE_COPY = {
+  "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi": ["How to care for a new piercing", "A beginner-friendly guide to cleaning, protecting, and monitoring a new piercing.", "Learn the practical daily habits that support healing and help reduce irritation during the early stages."],
+  "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay": ["Popular and beautiful ear piercing placements", "Explore popular ear piercing placements and the styling considerations for each one.", "From lobes to cartilage placements, each piercing has its own look, healing time, and jewelry options."],
+  "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu": ["Piercing aftercare and healing by placement", "Understand healing stages, daily aftercare, and signs that deserve attention.", "Healing can look different depending on placement, anatomy, jewelry, and daily routines. A calm, consistent aftercare plan makes a real difference."],
+  "lo-xo-khuyen-bi-chay-mau-khi-nao-can-luu-y": ["A bleeding piercing: when to be concerned", "Learn common reasons a piercing may bleed and the signs that call for professional advice.", "Minor bleeding can happen after trauma or irritation, but increasing symptoms should never be ignored."],
+  "lo-xo-khuyen-co-mui-hoi-nguyen-nhan-va-cach-xu-ly": ["Piercing odor: causes and practical care", "Understand what can cause piercing odor and how gentle cleaning can help.", "Build-up from skin oils, moisture, and debris can create odor. Simple, consistent care is usually more helpful than harsh products."],
+  "nhung-kieu-xo-khuyen-tai-duoc-yeu-thich-hien-nay": ["Popular ear piercing styles today", "Discover popular ear piercing styles, from minimalist placements to expressive curated ears.", "A thoughtful styling plan balances your anatomy, jewelry choices, lifestyle, and healing capacity."],
+  "phong-cach-xo-khuyen-dep-goi-y-cach-phoi-khuyen-ca-tinh": ["Beautiful piercing styles and jewelry pairing ideas", "Find piercing styling ideas and practical ways to create a balanced, personal look.", "Use proportion, metal tone, stone size, and placement to build a composition that feels intentional."],
+  "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin": ["Piercing studios in Da Nang: how to choose a trusted place", "Key criteria for choosing a piercing studio with clear hygiene, jewelry, and aftercare practices.", "A positive experience starts with transparent information, sterile practice, and a professional consultation."],
+  "tiem-xo-khuyen-gan-day-o-da-nang-cach-tim-dia-chi-phu-hop-va-an-toan": ["How to find a safe piercing studio near you in Da Nang", "Use practical criteria to compare nearby piercing studios and make a safer choice.", "Distance matters, but hygiene, jewelry quality, consultation, and follow-up support are equally important."],
+  "xo-khuyen-co-can-kieng-gi-khong-nhung-dieu-can-luu-y-sau-khi-xo": ["What to avoid after getting a piercing", "Important everyday precautions that help reduce irritation and support healing.", "Small choices around hygiene, pressure, cosmetics, and activity can make healing more comfortable."],
+  "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo": ["Can you swim after getting a piercing?", "Learn why swimming is best avoided while a piercing is healing and what to do after water exposure.", "New piercings need time to heal. Pools, the sea, and other shared water sources can increase irritation and infection risk."],
+  "xo-khuyen-hay-bam-khuyen-dau-hon-nhung-dieu-ban-nen-biet": ["Is needle piercing or piercing gun use more painful?", "Compare the technique, comfort, and safety considerations of needle piercing and piercing guns.", "Pain varies by placement and person, but sterile technique and suitable jewelry are central to a safer experience."],
+  "xo-khuyen-kieng-ruou-bia-bao-lau-nhung-luu-y-sau-khi-xo-khuyen": ["How long should you avoid alcohol after a piercing?", "Understand why alcohol may affect comfort and recovery after a new piercing.", "Giving your body time to recover, staying hydrated, and following professional aftercare advice support a smoother healing process."],
+  "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc": ["How long does a cartilage piercing take to heal?", "Learn about cartilage piercing healing time, daily care, and warning signs to monitor.", "Cartilage healing is gradual. Even when the outside looks settled, the inner channel may still need careful protection."],
+  "dia-diem-xo-khuyen-da-nang-goi-y-cac-tiem-xo-khuyen-dang-tham-khao": ["Piercing studios in Da Nang: places to consider", "A guide to piercing studios around Da Nang, with practical information to support your research.", "Use this directory as a starting point, then confirm current hours, jewelry availability, and services directly with each studio."]
+};
 
 if (i18n?.lang === "en") {
   articles.forEach(article => {
-    const translated = i18n.articles[article.slug];
+    const translated = i18n.articles[article.slug] || i18n.articles[ENGLISH_ARTICLE_ALIASES[article.slug]];
+    const copy = ENGLISH_ARTICLE_COPY[article.slug];
     if (!translated) return;
-    article.title = translated.title;
-    article.excerpt = translated.excerpt;
-    article.intro = translated.intro;
+    article.title = copy?.[0] || translated.title;
+    article.excerpt = copy?.[1] || translated.excerpt;
+    article.intro = copy?.[2] || translated.intro;
     if (translated.sections) article.sections = translated.sections.map(section => [...section]);
     if (translated.principles) article.principles = [...translated.principles];
   });
@@ -191,7 +226,7 @@ function renderFooter() {
       <div class="container footer-grid">
         <div class="footer-brand"><img src="${ASSET}logo-transparent.png" alt="Piercing Da Nang"><p>Cung cấp thông tin về các địa điểm xỏ khuyên uy tín, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div>
         <div><h3>Cam kết</h3><p>${icon("check")}Thông tin chính xác, cập nhật thường xuyên</p><p>${icon("check")}Đánh giá khách quan, minh bạch</p><p>${icon("check")}Vì cộng đồng xỏ khuyên an toàn</p></div>
-        <div><h3>Liên hệ</h3><p>${icon("phone")}0813 041 078</p><p>${icon("mail")}piercingdanang@gmail.com</p><p>${icon("pin")}52 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p><nav class="footer-social" aria-label="Mạng xã hội"><a href="https://www.tiktok.com/@_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">${socialIcon("tiktok")}</a><a href="https://www.instagram.com/_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">${socialIcon("instagram")}</a><a href="https://www.facebook.com/piercingdanang" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">${socialIcon("facebook")}</a></nav></div>
+        <div><h3>Liên hệ</h3><p>${icon("phone")}0813 041 078</p><p>${icon("mail")}piercingdanang@gmail.com</p><p>${icon("pin")}52 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p><nav class="footer-social" aria-label="Mạng xã hội"><a href="https://www.tiktok.com/@_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">${socialIcon("tiktok")}</a><a href="https://www.instagram.com/_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">${socialIcon("instagram")}</a><a href="https://www.facebook.com/piercingdanangg" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">${socialIcon("facebook")}</a></nav></div>
       </div>
       <div class="container footer-bottom"><span>© 2026 Piercing Danang. All rights reserved.</span><em></em></div>
     </footer>`;
@@ -245,7 +280,7 @@ function renderHome() {
     </section>
     <section class="section map-section" id="map-section">
       <div class="container">
-        <div class="intro-row"><div class="pin-mark">${icon("pin")}</div><div><h2>Tìm tiệm xỏ khuyên gần bạn</h2><p>Khám phá các tiệm xỏ khuyên tại Đà Nẵng thông qua bản đồ. Chọn phường bạn muốn tìm kiếm để xem danh sách trong khu vực.</p></div></div>
+        <div class="intro-row"><div class="pin-mark"><img src="${ASSET}shop-search-icon.png" alt=""></div><div><h2>Tìm tiệm xỏ khuyên gần bạn</h2><p>Khám phá các tiệm xỏ khuyên tại Đà Nẵng thông qua bản đồ. Chọn phường bạn muốn tìm kiếm để xem danh sách trong khu vực.</p></div></div>
         <div class="map-grid">
           <div class="map-visual google-map-frame"><iframe id="googleMapEmbed" class="google-map-embed" title="Google Maps các tiệm xỏ khuyên tại Đà Nẵng" src="https://www.google.com/maps?q=${initialMapQuery}&z=12&output=embed&hl=${mapLanguage}" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="google-map-open" id="googleMapOpen" href="https://www.google.com/maps/search/?api=1&query=${initialMapQuery}" target="_blank" rel="noopener noreferrer">Mở Google Maps ↗</a></div>
           <form class="map-filter" id="mapFilterForm" action="search.html">
@@ -318,15 +353,24 @@ function renderKnowledge() {
 }
 
 function renderCare() {
-  const managedCareArticles = managedArticles.filter(article => ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"].includes(article.category));
-  const careArticles = [...managedCareArticles, articles[8], articles[9], articles[10], articles[6], articles[11], articles[7]];
+  const careCategories = ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"];
+  const careArticles = [...new Map(
+    articles
+      .filter(article => careCategories.includes(article.category))
+      .map(article => [article.slug, article])
+  ).values()].sort((a, b) => articleDateValue(b) - articleDateValue(a));
+  const relatedArticles = [
+    newestManagedIn(["Xu hướng"]),
+    newestManagedIn(["Kiến thức"]),
+    newestManagedIn(["Địa điểm", "Kinh nghiệm"])
+  ].filter(Boolean);
   document.getElementById("app").innerHTML = `
     ${hero("Chăm sóc lỗ xỏ<br>sau khi xỏ khuyên", "Hướng dẫn chi tiết cách chăm sóc lỗ xỏ đúng cách, giúp lỗ xỏ nhanh lành, hạn chế viêm nhiễm và giữ được vẻ đẹp lâu dài.", "Cách chăm sóc", "care-hero")}
     <section class="section care-content"><div class="container">
-      <a class="care-feature" href="${articleUrl(articles[7].slug)}"><img src="${ASSET}hero-ear.jpg" alt="Chăm sóc lỗ xỏ"><div><h2>Những kiểu xỏ khuyên <br>được yêu thích hiện nay</h2><p>${articles[7].excerpt} Bài viết tổng hợp những nguyên tắc mà bạn không nên bỏ qua.</p><span class="text-link">Đọc bài viết ${icon("arrow")}</span></div></a>
-      ${sectionHeading("Bài viết liên quan", "article.html?slug=11-nguyen-tac-cham-soc-lo-xo")}
+      ${breadcrumb([["Cách chăm sóc", "care.html"]])}
       <div class="grid three care-grid">${careArticles.map(card).join("")}</div>
-    </div></section>`;
+    </div></section>
+    ${relatedArticles.length ? `<section class="section related-band"><div class="container">${sectionHeading("Bài viết liên quan")}<div class="grid three">${relatedArticles.map(card).join("")}</div></div></section>` : ""}`;
 }
 
 function renderSearch() {
@@ -583,22 +627,52 @@ function formatSectionHeading(title, index) {
   return `${index + 1}. ${value}`;
 }
 
-function formatSectionContent(text) {
-  return String(text || "")
+function formatLocationDetail(line) {
+  const match = line.match(/^(Địa chỉ|Địa chi|Đánh giá|Giờ mở cửa|Hotline|Holine|Facebook|Google maps?|Trang web chính thức):\s+(.+)$/i);
+  if (!match) return "";
+  return `<p class="location-meta"><strong>${escapeArticleHtml(match[1])}:</strong> ${linkifyArticleText(match[2])}</p>`;
+}
+
+function formatSectionContent(text, isLocationArticle = false) {
+  const lines = String(text || "")
     .split(/\n+/)
     .map(line => line.trim())
-    .filter(Boolean)
-    .map(line => {
-      if (isSectionSubheading(line)) return `<h3>${escapeArticleHtml(line.replace(/:$/, ""))}</h3>`;
+    .filter(Boolean);
+  const output = [];
+
+  for (let index = 0; index < lines.length; index += 1) {
+    const line = lines[index];
+    if (isLocationArticle) {
+      const detail = formatLocationDetail(line);
+      if (detail) {
+        output.push(detail);
+        continue;
+      }
+
+      const linkLabel = line.match(/^(Facebook|Google maps?|Trang web chính thức)$/i);
+      const nextLine = lines[index + 1];
+      if (linkLabel && /^https?:\/\//i.test(nextLine || "")) {
+        output.push(`<p class="location-meta"><strong>${escapeArticleHtml(linkLabel[1])}:</strong> ${linkifyArticleText(nextLine)}</p>`);
+        index += 1;
+        continue;
+      }
+    }
+
+      if (isSectionSubheading(line)) {
+        output.push(`<h3>${escapeArticleHtml(line.replace(/:$/, ""))}</h3>`);
+        continue;
+      }
       const labeledLine = !line.startsWith("•") && !line.includes("\t")
         ? line.match(/^([^:]{3,60}):\s+(.+)$/)
         : null;
       if (labeledLine && !/[.!?？;]$/.test(labeledLine[1])) {
-        return `<h3>${escapeArticleHtml(labeledLine[1])}</h3><p>${linkifyArticleText(labeledLine[2])}</p>`;
+        output.push(`<h3>${escapeArticleHtml(labeledLine[1])}</h3><p>${linkifyArticleText(labeledLine[2])}</p>`);
+        continue;
       }
-      return `<p>${linkifyArticleText(line)}</p>`;
-    })
-    .join("");
+      output.push(`<p>${linkifyArticleText(line)}</p>`);
+  }
+
+  return output.join("");
 }
 
 function renderArticle() {
@@ -607,11 +681,14 @@ function renderArticle() {
   document.title = `${article.title} | Piercing Da Nang`;
   const sections = article.principles
     ? article.principles.map((title,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${i+1}. ${title}</h2><p>${principleText(i)}</p></section>`).join("")
-    : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${formatSectionHeading(s[0], i)}</h2>${formatSectionContent(s[1])}${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
-  const relatedPool = ["Địa điểm", "Kinh nghiệm"].includes(article.category)
-    ? [articles[1], articles[0], articles[6]]
-    : [...articles.filter(a=>a.category===article.category), articles[0], articles[6], articles[2]];
-  const related = [...new Map(relatedPool.filter(a=>a.slug!==article.slug).map(a=>[a.slug,a])).values()].slice(0,3);
+    : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${formatSectionHeading(s[0], i)}</h2>${formatSectionContent(s[1], article.category === "Địa điểm")}${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
+  const relatedGroups = [
+    ["Địa điểm", "Kinh nghiệm"],
+    ["Xu hướng"],
+    ["Kiến thức"],
+    ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"]
+  ];
+  const related = relatedGroups.map(categories => randomRelatedArticle(categories, article.slug)).filter(Boolean);
   document.getElementById("app").innerHTML = `
     <article class="blog-page">
       <div class="container blog-breadcrumb">${breadcrumb([[article.category, categoryUrl(article.category)],[article.title,""]])}</div>
@@ -622,9 +699,18 @@ function renderArticle() {
           <img class="blog-hero-image" src="${articleImage(article)}" alt="${article.title}">
           <div class="blog-body">${sections}<p class="blog-closing">Hy vọng những gợi ý trên giúp bạn có thêm thông tin để đưa ra lựa chọn phù hợp. Đừng quên tìm hiểu kỹ và ưu tiên sự an toàn trong suốt quá trình xỏ cũng như chăm sóc lỗ xỏ.</p></div>
         </div>
-        <aside class="related-sidebar"><h2>Bài viết liên quan</h2>${related.slice(0,2).map(sidebarCard).join("")}</aside>
+        <aside class="related-sidebar"><h2>Bài viết liên quan</h2>${related.map(sidebarCard).join("")}</aside>
       </div>
     </article>`;
+}
+
+function randomRelatedArticle(categories, excludedSlug) {
+  const candidates = [...new Map(
+    articles
+      .filter(item => categories.includes(item.category) && item.slug !== excludedSlug)
+      .map(item => [item.slug, item])
+  ).values()];
+  return candidates.length ? candidates[Math.floor(Math.random() * candidates.length)] : null;
 }
 
 function sidebarCard(article) {
