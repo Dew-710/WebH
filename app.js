@@ -95,6 +95,7 @@ const shops = [
 const districts = ["Hải Châu", "Cẩm Lệ", "Thanh Khê", "An Khê", "An Hải", "Sơn Trà", "Ngũ Hành Sơn", "Hòa Khánh", "Hòa Cường"];
 const i18n = window.PD_I18N;
 const t = value => i18n?.t(value) || value;
+const englishArticlesBySlug = new Map((Array.isArray(window.PD_ENGLISH_ARTICLES) ? window.PD_ENGLISH_ARTICLES : []).map(article => [article.slug, article]));
 const ENGLISH_ARTICLE_ALIASES = {
   "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi": "cach-cham-soc-lo-xo-dung-cach",
   "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay": "5-kieu-xo-duoc-yeu-thich",
@@ -149,13 +150,15 @@ const ENGLISH_ARTICLE_SECTIONS = {
 
 if (i18n?.lang === "en") {
   articles.forEach(article => {
-    const translated = i18n.articles[article.slug] || i18n.articles[ENGLISH_ARTICLE_ALIASES[article.slug]];
+    const directTranslation = englishArticlesBySlug.get(article.slug);
+    const translated = directTranslation || i18n.articles[article.slug] || i18n.articles[ENGLISH_ARTICLE_ALIASES[article.slug]];
     const copy = ENGLISH_ARTICLE_COPY[article.slug];
     if (!translated) return;
-    article.title = copy?.[0] || translated.title;
-    article.excerpt = copy?.[1] || translated.excerpt;
-    article.intro = copy?.[2] || translated.intro;
-    if (ENGLISH_ARTICLE_SECTIONS[article.slug]) article.sections = ENGLISH_ARTICLE_SECTIONS[article.slug].map(section => [...section]);
+    article.title = directTranslation?.title || copy?.[0] || translated.title;
+    article.excerpt = directTranslation?.excerpt || copy?.[1] || translated.excerpt;
+    article.intro = directTranslation?.intro || copy?.[2] || translated.intro;
+    if (directTranslation?.sections) article.sections = directTranslation.sections.map(section => [...section]);
+    else if (ENGLISH_ARTICLE_SECTIONS[article.slug]) article.sections = ENGLISH_ARTICLE_SECTIONS[article.slug].map(section => [...section]);
     else if (translated.sections) article.sections = translated.sections.map(section => [...section]);
     if (translated.principles) article.principles = [...translated.principles];
   });
