@@ -200,6 +200,16 @@ function buildArticleHtml(article) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${description}">
+  <link rel="canonical" href="https://dew-710.github.io/WebH/posts/${escapeHtml(article.slug)}.html">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">
+  <meta property="og:image" content="https://dew-710.github.io/WebH/${escapeHtml(article.image || DEFAULT_IMAGE)}">
+  <meta property="og:url" content="https://dew-710.github.io/WebH/posts/${escapeHtml(article.slug)}.html">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${title}">
+  <meta name="twitter:description" content="${description}">
+  <meta name="twitter:image" content="https://dew-710.github.io/WebH/${escapeHtml(article.image || DEFAULT_IMAGE)}">
   <base href="../">
   <link rel="icon" href="data:,">
   <title>${title} | Piercing Da Nang</title>
@@ -309,7 +319,7 @@ function renderTable(query = "") {
   const articles = state.articles.filter(article => `${article.title} ${article.category}`.toLocaleLowerCase("vi").includes(normalized));
   $("#articleTableBody").innerHTML = articles.map(article => `
     <tr>
-      <td><div class="article-name"><img src="${escapeHtml(article.image || DEFAULT_IMAGE)}" alt=""><div><strong>${escapeHtml(article.title)}</strong><small>posts/${escapeHtml(article.slug)}.html</small></div></div></td>
+      <td><div class="article-name"><img src="${escapeHtml(article.image || DEFAULT_IMAGE)}" alt="${escapeHtml(article.title)}"><div><strong>${escapeHtml(article.title)}</strong><small>posts/${escapeHtml(article.slug)}.html</small></div></div></td>
       <td>${escapeHtml(article.category)}</td>
       <td>${escapeHtml(article.date)}</td>
       <td><span class="status-pill ${article.published === false ? "draft" : ""}">${article.published === false ? "Bản nháp" : "Công khai"}</span></td>

@@ -169,6 +169,44 @@ if (i18n?.lang === "en") {
 
 const page = document.body.dataset.page;
 
+function setHeadMeta(name, content, property = false) {
+  if (!content) return;
+  const attribute = property ? "property" : "name";
+  let meta = document.head.querySelector(`meta[${attribute}="${name}"]`);
+  if (!meta) {
+    meta = document.createElement("meta");
+    meta.setAttribute(attribute, name);
+    document.head.appendChild(meta);
+  }
+  meta.content = content;
+}
+
+function setSocialMeta(title, description, image, url, type = "article") {
+  const absoluteImage = /^https?:\/\//i.test(image)
+    ? image
+    : `https://dew-710.github.io/WebH/${image.replace(/^\/+/, "")}`;
+  setHeadMeta("og:title", title, true);
+  setHeadMeta("og:description", description, true);
+  setHeadMeta("og:image", absoluteImage, true);
+  setHeadMeta("og:url", url, true);
+  setHeadMeta("og:type", type, true);
+  setHeadMeta("twitter:card", "summary_large_image");
+  setHeadMeta("twitter:title", title);
+  setHeadMeta("twitter:description", description);
+  setHeadMeta("twitter:image", absoluteImage);
+}
+
+function setJsonLd(id, data) {
+  let script = document.getElementById(id);
+  if (!script) {
+    script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.id = id;
+    document.head.appendChild(script);
+  }
+  script.textContent = JSON.stringify(data);
+}
+
 function articleUrl(slug) {
   const article = articles.find(item => item.slug === slug);
   return article?.staticPath || `article.html?slug=${encodeURIComponent(slug)}`;
@@ -289,6 +327,29 @@ function breadcrumb(items) {
 }
 
 function renderHome() {
+  document.title = "Piercing Da Nang | Tiệm xỏ khuyên uy tín Đà Nẵng";
+  setSocialMeta(
+    document.title,
+    "Khám phá địa điểm xỏ khuyên uy tín, xu hướng và cách chăm sóc lỗ xỏ tại Đà Nẵng.",
+    "assets/images/hero-ear.jpg",
+    "https://dew-710.github.io/WebH/",
+    "website"
+  );
+  setJsonLd("website-schema", {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Piercing Da Nang",
+    "url": "https://dew-710.github.io/WebH/"
+  });
+  setJsonLd("organization-schema", {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Piercing Danang",
+    "url": "https://dew-710.github.io/WebH/",
+    "logo": "https://dew-710.github.io/WebH/assets/images/logo-transparent.png",
+    "email": "piercingdanang@gmail.com",
+    "telephone": "0813041078"
+  });
   const featured = [articles[0], articles[1]];
   const mapLanguage = i18n?.lang === "en" ? "en" : "vi";
   const initialMapQuery = encodeURIComponent(i18n?.lang === "en" ? "piercing Da Nang" : "xỏ khuyên Đà Nẵng");
@@ -301,7 +362,7 @@ function renderHome() {
     </section>
     <section class="section map-section" id="map-section">
       <div class="container">
-        <div class="intro-row"><div class="pin-mark"><img src="${ASSET}shop-search-icon.png" alt=""></div><div><h2>Tìm tiệm xỏ khuyên gần bạn</h2><p>Khám phá các tiệm xỏ khuyên tại Đà Nẵng thông qua bản đồ. Chọn phường bạn muốn tìm kiếm để xem danh sách trong khu vực.</p></div></div>
+        <div class="intro-row"><div class="pin-mark"><img src="${ASSET}shop-search-icon.png" alt="Biểu tượng tìm tiệm xỏ khuyên"></div><div><h2>Tìm tiệm xỏ khuyên gần bạn</h2><p>Khám phá các tiệm xỏ khuyên tại Đà Nẵng thông qua bản đồ. Chọn phường bạn muốn tìm kiếm để xem danh sách trong khu vực.</p></div></div>
         <div class="map-grid">
           <div class="map-visual google-map-frame"><iframe id="googleMapEmbed" class="google-map-embed" title="Google Maps các tiệm xỏ khuyên tại Đà Nẵng" src="https://www.google.com/maps?q=${initialMapQuery}&z=12&output=embed&hl=${mapLanguage}" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="google-map-open" id="googleMapOpen" href="https://www.google.com/maps/search/?api=1&query=${initialMapQuery}" target="_blank" rel="noopener noreferrer">Mở Google Maps ↗</a></div>
           <form class="map-filter" id="mapFilterForm" action="search.html">
@@ -326,6 +387,8 @@ function renderHome() {
 }
 
 function renderLocations() {
+  document.title = "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
+  setSocialMeta(document.title, "Khám phá các địa điểm xỏ khuyên uy tín tại Đà Nẵng.", "assets/images/city.jpg", "https://dew-710.github.io/WebH/locations.html", "website");
   renderDirectory(true);
   document.getElementById("app").insertAdjacentHTML("afterbegin", hero(
     "Địa điểm xỏ khuyên<br>tại Đà Nẵng",
@@ -336,6 +399,8 @@ function renderLocations() {
 }
 
 function renderTrends() {
+  document.title = "Xu hướng Xỏ Khuyên 2026 | Piercing Da Nang";
+  setSocialMeta(document.title, "Cập nhật các xu hướng xỏ khuyên mới nhất.", "assets/images/ear-card.jpg", "https://dew-710.github.io/WebH/trends.html", "website");
   const trendArticles = [...new Map(
     managedArticles
       .filter(article => article.category === "Xu hướng")
@@ -355,6 +420,8 @@ function renderTrends() {
 }
 
 function renderKnowledge() {
+  document.title = "Kiến thức Xỏ Khuyên | Piercing Da Nang";
+  setSocialMeta(document.title, "Kiến thức xỏ khuyên an toàn từ chuẩn bị đến chăm sóc.", "assets/images/process.jpg", "https://dew-710.github.io/WebH/knowledge.html", "website");
   const knowledgeArticles = [...new Map(
     managedArticles
       .filter(article => article.category === "Kiến thức")
@@ -374,6 +441,8 @@ function renderKnowledge() {
 }
 
 function renderCare() {
+  document.title = "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Da Nang";
+  setSocialMeta(document.title, "Hướng dẫn chăm sóc lỗ xỏ sau khi xỏ khuyên.", "assets/images/aftercare.jpg", "https://dew-710.github.io/WebH/care.html", "website");
   const careCategories = ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"];
   const careArticles = [...new Map(
     articles
@@ -395,6 +464,15 @@ function renderCare() {
 }
 
 function renderSearch() {
+  const params = new URLSearchParams(location.search);
+  const query = params.get("q")?.trim();
+  const district = params.get("district")?.trim();
+  document.title = query
+    ? `Tìm kiếm "${query}" | Piercing Da Nang`
+    : district
+      ? `Tiệm xỏ khuyên phường ${district} | Piercing Da Nang`
+      : "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
+  setSocialMeta(document.title, "Tìm tiệm xỏ khuyên tại các phường ở Đà Nẵng.", "assets/images/map-danang.jpg", "https://dew-710.github.io/WebH/search.html", "website");
   renderDirectory(false);
 }
 
@@ -700,6 +778,65 @@ function renderArticle() {
   const slug = document.body.dataset.articleSlug || new URLSearchParams(location.search).get("slug") || articles[7].slug;
   const article = articles.find(a=>a.slug===slug) || articles[7];
   document.title = `${article.title} | Piercing Da Nang`;
+  const staticPath = article.staticPath || `posts/${article.slug}.html`;
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement("link");
+    canonical.rel = "canonical";
+    document.head.appendChild(canonical);
+  }
+  canonical.href = `https://dew-710.github.io/WebH/${staticPath}`;
+  const description = article.excerpt || "Bài viết về xỏ khuyên tại Đà Nẵng.";
+  setHeadMeta("description", description);
+  setSocialMeta(document.title, description, articleImage(article), canonical.href);
+  setJsonLd("article-schema", {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": article.title,
+    "description": description,
+    "image": /^https?:\/\//i.test(articleImage(article))
+      ? articleImage(article)
+      : `https://dew-710.github.io/WebH/${articleImage(article).replace(/^\/+/, "")}`,
+    "datePublished": article.updatedAt || undefined,
+    "dateModified": article.updatedAt || undefined,
+    "author": {
+      "@type": "Organization",
+      "name": "Piercing Danang"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Piercing Danang",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dew-710.github.io/WebH/assets/images/logo-transparent.png"
+      }
+    },
+    "mainEntityOfPage": canonical.href
+  });
+  setJsonLd("breadcrumb-schema", {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Trang chủ",
+        "item": "https://dew-710.github.io/WebH/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": article.category,
+        "item": `https://dew-710.github.io/WebH/${categoryUrl(article.category)}`
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": article.title,
+        "item": canonical.href
+      }
+    ]
+  });
   const sections = article.principles
     ? article.principles.map((title,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${i+1}. ${title}</h2><p>${principleText(i)}</p></section>`).join("")
     : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${formatSectionHeading(s[0], i)}</h2>${formatSectionContent(s[1], article.category === "Địa điểm")}${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
