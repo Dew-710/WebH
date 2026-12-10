@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://dew-710.github.io/WebH/sitemap.xml
+Sitemap: https://piercingdanang.info.vn/sitemap.xml

@@ -200,16 +200,19 @@ function buildArticleHtml(article) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${description}">
-  <link rel="canonical" href="https://dew-710.github.io/WebH/posts/${escapeHtml(article.slug)}.html">
+  <link rel="canonical" href="https://piercingdanang.info.vn/posts/${escapeHtml(article.slug)}.html">
+  <link rel="alternate" hreflang="vi" href="https://piercingdanang.info.vn/posts/${escapeHtml(article.slug)}.html">
+  <link rel="alternate" hreflang="en" href="https://piercingdanang.info.vn/posts/${escapeHtml(article.slug)}.html?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://piercingdanang.info.vn/posts/${escapeHtml(article.slug)}.html">
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
-  <meta property="og:image" content="https://dew-710.github.io/WebH/${escapeHtml(article.image || DEFAULT_IMAGE)}">
-  <meta property="og:url" content="https://dew-710.github.io/WebH/posts/${escapeHtml(article.slug)}.html">
+  <meta property="og:image" content="https://piercingdanang.info.vn/${escapeHtml(article.image || DEFAULT_IMAGE)}">
+  <meta property="og:url" content="https://piercingdanang.info.vn/posts/${escapeHtml(article.slug)}.html">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${title}">
   <meta name="twitter:description" content="${description}">
-  <meta name="twitter:image" content="https://dew-710.github.io/WebH/${escapeHtml(article.image || DEFAULT_IMAGE)}">
+  <meta name="twitter:image" content="https://piercingdanang.info.vn/${escapeHtml(article.image || DEFAULT_IMAGE)}">
   <base href="../">
   <link rel="icon" href="data:,">
   <title>${title} | Piercing Da Nang</title>

@@ -3,10 +3,24 @@
   const lang = queryLang === "en" || queryLang === "vi" ? queryLang : (localStorage.getItem("pd-language") || "vi");
   localStorage.setItem("pd-language", lang);
   document.documentElement.lang = lang;
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) {
+    const canonicalUrl = new URL(canonical.href);
+    canonicalUrl.searchParams.delete("lang");
+    if (lang === "en") canonicalUrl.searchParams.set("lang", "en");
+    canonical.href = canonicalUrl.toString();
+  }
 
   const ui = {
     "Trang chủ": "Home",
     "Piercing Da Nang": "Piercing Da Nang",
+    "Piercing Da Nang | Tiệm xỏ khuyên uy tín tại Đà Nẵng": "Piercing Da Nang | Trusted Piercing Studios in Da Nang",
+    "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Da Nang": "Piercing Studios in Da Nang | Piercing Da Nang",
+    "Xu hướng Xỏ Khuyên 2026 | Piercing Da Nang": "Piercing Trends 2026 | Piercing Da Nang",
+    "Kiến thức Xỏ Khuyên | Piercing Da Nang": "Piercing Guide | Piercing Da Nang",
+    "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Da Nang": "Piercing Aftercare Guide | Piercing Da Nang",
+    "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Da Nang": "Find Piercing Studios in Da Nang | Piercing Da Nang",
+    "Tìm hiểu xỏ khuyên tại Đà Nẵng | Piercing Da Nang": "Piercing Guide for Da Nang | Piercing Da Nang",
     "Xỏ khuyên": "Piercing",
     "xỏ khuyên": "piercing studios",
     "mới nhất": "latest",
@@ -330,11 +344,13 @@
   ];
 
   function translateString(value) {
+    let match;
     const exact = ui[value];
     if (exact) return exact;
+    if ((match = value.match(/^Tìm kiếm "(.+)" \| Piercing Da Nang$/))) return `Search "${match[1]}" | Piercing Da Nang`;
+    if ((match = value.match(/^Tiệm xỏ khuyên phường (.+) \| Piercing Da Nang$/))) return `Piercing studios in ${match[1]} Ward | Piercing Da Nang`;
     const caseInsensitiveKey = Object.keys(ui).find(key => key.toLocaleLowerCase() === String(value).toLocaleLowerCase());
     if (caseInsensitiveKey) return ui[caseInsensitiveKey];
-    let match;
     if ((match = value.match(/^(\d+) tiệm xỏ khuyên tại phường (.+)$/))) return `${match[1]} piercing studios in ${match[2]} Ward`;
     if ((match = value.match(/^(\d+) tiệm xỏ khuyên tại Đà Nẵng$/))) return `${match[1]} piercing studios in Da Nang`;
     if ((match = value.match(/^\((\d+) đánh giá\)$/))) return `(${match[1]} reviews)`;

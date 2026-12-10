@@ -184,11 +184,13 @@ function setHeadMeta(name, content, property = false) {
 function setSocialMeta(title, description, image, url, type = "article") {
   const absoluteImage = /^https?:\/\//i.test(image)
     ? image
-    : `https://dew-710.github.io/WebH/${image.replace(/^\/+/, "")}`;
+    : `https://piercingdanang.info.vn/${image.replace(/^\/+/, "")}`;
+  const socialUrl = new URL(url);
+  if (i18n?.lang === "en") socialUrl.searchParams.set("lang", "en");
   setHeadMeta("og:title", title, true);
   setHeadMeta("og:description", description, true);
   setHeadMeta("og:image", absoluteImage, true);
-  setHeadMeta("og:url", url, true);
+  setHeadMeta("og:url", socialUrl.toString(), true);
   setHeadMeta("og:type", type, true);
   setHeadMeta("twitter:card", "summary_large_image");
   setHeadMeta("twitter:title", title);
@@ -327,26 +329,26 @@ function breadcrumb(items) {
 }
 
 function renderHome() {
-  document.title = "Piercing Da Nang | Tiệm xỏ khuyên uy tín Đà Nẵng";
+  document.title = "Piercing Da Nang | Tiệm xỏ khuyên uy tín tại Đà Nẵng";
   setSocialMeta(
     document.title,
     "Khám phá địa điểm xỏ khuyên uy tín, xu hướng và cách chăm sóc lỗ xỏ tại Đà Nẵng.",
     "assets/images/hero-ear.jpg",
-    "https://dew-710.github.io/WebH/",
+    "https://piercingdanang.info.vn/",
     "website"
   );
   setJsonLd("website-schema", {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Piercing Da Nang",
-    "url": "https://dew-710.github.io/WebH/"
+    "url": "https://piercingdanang.info.vn/"
   });
   setJsonLd("organization-schema", {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Piercing Danang",
-    "url": "https://dew-710.github.io/WebH/",
-    "logo": "https://dew-710.github.io/WebH/assets/images/logo-transparent.png",
+    "url": "https://piercingdanang.info.vn/",
+    "logo": "https://piercingdanang.info.vn/assets/images/logo-transparent.png",
     "email": "piercingdanang@gmail.com",
     "telephone": "0813041078"
   });
@@ -388,7 +390,7 @@ function renderHome() {
 
 function renderLocations() {
   document.title = "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
-  setSocialMeta(document.title, "Khám phá các địa điểm xỏ khuyên uy tín tại Đà Nẵng.", "assets/images/city.jpg", "https://dew-710.github.io/WebH/locations.html", "website");
+  setSocialMeta(document.title, "Khám phá các địa điểm xỏ khuyên uy tín tại Đà Nẵng.", "assets/images/city.jpg", "https://piercingdanang.info.vn/locations.html", "website");
   renderDirectory(true);
   document.getElementById("app").insertAdjacentHTML("afterbegin", hero(
     "Địa điểm xỏ khuyên<br>tại Đà Nẵng",
@@ -400,7 +402,7 @@ function renderLocations() {
 
 function renderTrends() {
   document.title = "Xu hướng Xỏ Khuyên 2026 | Piercing Da Nang";
-  setSocialMeta(document.title, "Cập nhật các xu hướng xỏ khuyên mới nhất.", "assets/images/ear-card.jpg", "https://dew-710.github.io/WebH/trends.html", "website");
+  setSocialMeta(document.title, "Cập nhật các xu hướng xỏ khuyên mới nhất.", "assets/images/ear-card.jpg", "https://piercingdanang.info.vn/trends.html", "website");
   const trendArticles = [...new Map(
     managedArticles
       .filter(article => article.category === "Xu hướng")
@@ -421,7 +423,7 @@ function renderTrends() {
 
 function renderKnowledge() {
   document.title = "Kiến thức Xỏ Khuyên | Piercing Da Nang";
-  setSocialMeta(document.title, "Kiến thức xỏ khuyên an toàn từ chuẩn bị đến chăm sóc.", "assets/images/process.jpg", "https://dew-710.github.io/WebH/knowledge.html", "website");
+  setSocialMeta(document.title, "Kiến thức xỏ khuyên an toàn từ chuẩn bị đến chăm sóc.", "assets/images/process.jpg", "https://piercingdanang.info.vn/knowledge.html", "website");
   const knowledgeArticles = [...new Map(
     managedArticles
       .filter(article => article.category === "Kiến thức")
@@ -442,7 +444,7 @@ function renderKnowledge() {
 
 function renderCare() {
   document.title = "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Da Nang";
-  setSocialMeta(document.title, "Hướng dẫn chăm sóc lỗ xỏ sau khi xỏ khuyên.", "assets/images/aftercare.jpg", "https://dew-710.github.io/WebH/care.html", "website");
+  setSocialMeta(document.title, "Hướng dẫn chăm sóc lỗ xỏ sau khi xỏ khuyên.", "assets/images/aftercare.jpg", "https://piercingdanang.info.vn/care.html", "website");
   const careCategories = ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"];
   const careArticles = [...new Map(
     articles
@@ -472,7 +474,7 @@ function renderSearch() {
     : district
       ? `Tiệm xỏ khuyên phường ${district} | Piercing Da Nang`
       : "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
-  setSocialMeta(document.title, "Tìm tiệm xỏ khuyên tại các phường ở Đà Nẵng.", "assets/images/map-danang.jpg", "https://dew-710.github.io/WebH/search.html", "website");
+  setSocialMeta(document.title, "Tìm tiệm xỏ khuyên tại các phường ở Đà Nẵng.", "assets/images/map-danang.jpg", "https://piercingdanang.info.vn/search.html", "website");
   renderDirectory(false);
 }
 
@@ -785,7 +787,9 @@ function renderArticle() {
     canonical.rel = "canonical";
     document.head.appendChild(canonical);
   }
-  canonical.href = `https://dew-710.github.io/WebH/${staticPath}`;
+  const canonicalUrl = new URL(`https://piercingdanang.info.vn/${staticPath}`);
+  if (i18n?.lang === "en") canonicalUrl.searchParams.set("lang", "en");
+  canonical.href = canonicalUrl.toString();
   const description = article.excerpt || "Bài viết về xỏ khuyên tại Đà Nẵng.";
   setHeadMeta("description", description);
   setSocialMeta(document.title, description, articleImage(article), canonical.href);
@@ -796,7 +800,7 @@ function renderArticle() {
     "description": description,
     "image": /^https?:\/\//i.test(articleImage(article))
       ? articleImage(article)
-      : `https://dew-710.github.io/WebH/${articleImage(article).replace(/^\/+/, "")}`,
+      : `https://piercingdanang.info.vn/${articleImage(article).replace(/^\/+/, "")}`,
     "datePublished": article.updatedAt || undefined,
     "dateModified": article.updatedAt || undefined,
     "author": {
@@ -808,7 +812,7 @@ function renderArticle() {
       "name": "Piercing Danang",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://dew-710.github.io/WebH/assets/images/logo-transparent.png"
+        "url": "https://piercingdanang.info.vn/assets/images/logo-transparent.png"
       }
     },
     "mainEntityOfPage": canonical.href
@@ -821,13 +825,13 @@ function renderArticle() {
         "@type": "ListItem",
         "position": 1,
         "name": "Trang chủ",
-        "item": "https://dew-710.github.io/WebH/"
+        "item": "https://piercingdanang.info.vn/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": article.category,
-        "item": `https://dew-710.github.io/WebH/${categoryUrl(article.category)}`
+        "item": `https://piercingdanang.info.vn/${categoryUrl(article.category)}`
       },
       {
         "@type": "ListItem",
