@@ -13,14 +13,14 @@
 
   const ui = {
     "Trang chủ": "Home",
-    "Piercing Da Nang": "Piercing Da Nang",
-    "Piercing Da Nang | Tiệm xỏ khuyên uy tín tại Đà Nẵng": "Piercing Da Nang | Trusted Piercing Studios in Da Nang",
-    "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Da Nang": "Piercing Studios in Da Nang | Piercing Da Nang",
-    "Xu hướng Xỏ Khuyên 2026 | Piercing Da Nang": "Piercing Trends 2026 | Piercing Da Nang",
-    "Kiến thức Xỏ Khuyên | Piercing Da Nang": "Piercing Guide | Piercing Da Nang",
-    "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Da Nang": "Piercing Aftercare Guide | Piercing Da Nang",
-    "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Da Nang": "Find Piercing Studios in Da Nang | Piercing Da Nang",
-    "Tìm hiểu xỏ khuyên tại Đà Nẵng | Piercing Da Nang": "Piercing Guide for Da Nang | Piercing Da Nang",
+    "Piercing Danang": "Piercing Danang",
+    "Piercing Danang | Khám Phá Địa Điểm Xỏ Khuyên Tại Đà Nẵng": "Piercing Danang | Discover Piercing Locations in Da Nang",
+    "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Danang": "Piercing Studios in Da Nang | Piercing Danang",
+    "Xu hướng Xỏ Khuyên 2026 | Piercing Danang": "Piercing Trends 2026 | Piercing Danang",
+    "Kiến thức Xỏ Khuyên | Piercing Danang": "Piercing Guide | Piercing Danang",
+    "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Danang": "Piercing Aftercare Guide | Piercing Danang",
+    "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Danang": "Find Piercing Studios in Da Nang | Piercing Danang",
+    "Tìm hiểu xỏ khuyên tại Đà Nẵng | Piercing Danang": "Piercing Guide for Da Nang | Piercing Danang",
     "Xỏ khuyên": "Piercing",
     "xỏ khuyên": "piercing studios",
     "mới nhất": "latest",
@@ -38,7 +38,7 @@
     "Mở menu": "Open menu",
     "Đóng tìm kiếm": "Close search",
     "Đóng chi tiết": "Close details",
-    "Tìm trong Piercing Da Nang": "Search Piercing Da Nang",
+    "Tìm trong Piercing Danang": "Search Piercing Danang",
     "Tên tiệm, địa chỉ, bài viết...": "Studio, address, article...",
     "Tìm kiếm": "Search",
     "Chăm sóc lỗ xỏ": "Piercing aftercare",
@@ -134,7 +134,7 @@
     "Trong bài viết": "In this article",
     "Chia sẻ bài viết": "Share article",
     "Điều quan trọng nhất": "Most important takeaway",
-    "Biên tập bởi Piercing Da Nang": "Edited by Piercing Da Nang",
+    "Biên tập bởi Piercing Danang": "Edited by Piercing Danang",
     "Bài viết liên quan": "Related articles",
     "Hy vọng những gợi ý trên giúp bạn có thêm thông tin để đưa ra lựa chọn phù hợp. Đừng quên tìm hiểu kỹ và ưu tiên sự an toàn trong suốt quá trình xỏ cũng như chăm sóc lỗ xỏ.": "We hope these suggestions help you make an informed choice. Research carefully and prioritize safety throughout the piercing and aftercare process.",
     "Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.": "The information and reviews are compiled to help you research before booking.",
@@ -146,13 +146,13 @@
     "Liên hệ": "Contact",
     "Cung cấp thông tin về các địa điểm xỏ khuyên uy tín, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.": "Trusted studio listings, piercing knowledge, and aftercare guidance for Da Nang.",
     "Đội ngũ tổng hợp địa điểm, kiến thức và hướng dẫn chăm sóc piercing tại Đà Nẵng.": "Our team curates studio listings, piercing knowledge, and aftercare guidance in Da Nang."
-    ,"Piercing Da Nang - địa điểm, xu hướng, kiến thức và cách chăm sóc lỗ xỏ tại Đà Nẵng.": "Piercing Da Nang - studios, trends, guides, and aftercare in Da Nang."
-    ,"Địa điểm xỏ khuyên | Piercing Da Nang": "Piercing studios | Piercing Da Nang"
-    ,"Xu hướng xỏ khuyên | Piercing Da Nang": "Piercing trends | Piercing Da Nang"
-    ,"Kiến thức xỏ khuyên | Piercing Da Nang": "Piercing guide | Piercing Da Nang"
-    ,"Cách chăm sóc | Piercing Da Nang": "Aftercare | Piercing Da Nang"
-    ,"Kết quả tìm kiếm | Piercing Da Nang": "Search results | Piercing Da Nang"
-    ,"Bài viết | Piercing Da Nang": "Article | Piercing Da Nang"
+    ,"Piercing Danang - địa điểm, xu hướng, kiến thức và cách chăm sóc lỗ xỏ tại Đà Nẵng.": "Piercing Danang - studios, trends, guides, and aftercare in Da Nang."
+    ,"Địa điểm xỏ khuyên | Piercing Danang": "Piercing studios | Piercing Danang"
+    ,"Xu hướng xỏ khuyên | Piercing Danang": "Piercing trends | Piercing Danang"
+    ,"Kiến thức xỏ khuyên | Piercing Danang": "Piercing guide | Piercing Danang"
+    ,"Cách chăm sóc | Piercing Danang": "Aftercare | Piercing Danang"
+    ,"Kết quả tìm kiếm | Piercing Danang": "Search results | Piercing Danang"
+    ,"Bài viết | Piercing Danang": "Article | Piercing Danang"
     ,"Tư vấn vị trí phù hợp với hình dáng khuôn mặt và nhu cầu cá nhân.": "Placement advice based on facial features and personal needs."
     ,"Kiểm tra tình trạng sức khỏe, dị ứng nếu có.": "Review health conditions and allergies when relevant."
     ,"Vệ sinh vùng da và dụng cụ, đảm bảo vô trùng.": "Clean the skin and instruments and maintain sterility."
@@ -347,8 +347,8 @@
     let match;
     const exact = ui[value];
     if (exact) return exact;
-    if ((match = value.match(/^Tìm kiếm "(.+)" \| Piercing Da Nang$/))) return `Search "${match[1]}" | Piercing Da Nang`;
-    if ((match = value.match(/^Tiệm xỏ khuyên phường (.+) \| Piercing Da Nang$/))) return `Piercing studios in ${match[1]} Ward | Piercing Da Nang`;
+    if ((match = value.match(/^Tìm kiếm "(.+)" \| Piercing Danang$/))) return `Search "${match[1]}" | Piercing Danang`;
+    if ((match = value.match(/^Tiệm xỏ khuyên phường (.+) \| Piercing Danang$/))) return `Piercing studios in ${match[1]} Ward | Piercing Danang`;
     const caseInsensitiveKey = Object.keys(ui).find(key => key.toLocaleLowerCase() === String(value).toLocaleLowerCase());
     if (caseInsensitiveKey) return ui[caseInsensitiveKey];
     if ((match = value.match(/^(\d+) tiệm xỏ khuyên tại phường (.+)$/))) return `${match[1]} piercing studios in ${match[2]} Ward`;

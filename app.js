@@ -71,7 +71,7 @@ const shops = [
   {name:"Dot Dot Gem", district:"Hải Châu", rating:5.0, reviews:283, address:"25 Nguyễn Văn Linh, phường Hải Châu", hours:"08:30 - 21:00", phone:"0346 086 899", social:"Dot Dot Gem", facebook:"https://www.facebook.com/dotdotgem", maps:"https://maps.app.goo.gl/AMgoDLVSgy7rj4et7", image:"assets/source-media/image15.jpeg", description:"Đây là địa chỉ chuyên về xỏ khuyên và trang sức piercing tại phường Hải Châu, Đà Nẵng. Tiệm phù hợp với những khách hàng yêu thích phong cách cá nhân và muốn tạo điểm nhấn cho diện mạo thông qua các kiểu xỏ tai, xỏ khuyên kết hợp cùng trang sức. Với số lượng đánh giá khá lớn và mức đánh giá cao, Dot Dot Gem là một địa chỉ được nhiều khách hàng quan tâm khi tìm kiếm dịch vụ piercing tại khu vực trung tâm Đà Nẵng."},
   {name:"Bo Piercing", district:"Cẩm Lệ", rating:5.0, reviews:6, address:"K200/30/16 Ông Ích Đường, phường Cẩm Lệ", hours:"10:00 - 23:00", phone:"0905 612 344", social:"Bo piercing - Xỏ Khuyên Đà Nẵng", facebook:"https://www.facebook.com/profile.php?id=100085348746431", maps:"https://maps.app.goo.gl/Y3Ab92n1mwc98USWA", image:"assets/source-media/image18.jpeg", description:"Bo Piercing phù hợp với những khách hàng muốn thực hiện các kiểu xỏ và lựa chọn trang sức theo phong cách cá nhân. Tiệm tập trung vào dịch vụ piercing, từ những vị trí xỏ cơ bản đến các kiểu xỏ tạo điểm nhấn cho tai. Với thời gian hoạt động kéo dài trong ngày, Bo Piercing cũng thuận tiện cho khách hàng sắp xếp lịch đến thực hiện dịch vụ."},
   {name:"Bean TATTOO & PIERCING", district:"Cẩm Lệ", rating:null, reviews:null, address:"11 Đỗ Thúc Tịnh, phường Cẩm Lệ", hours:"08:00 - 20:00", phone:"0905 983 345", social:"Bean Tattoo & Piercing", facebook:"https://www.facebook.com/profile.php?id=61550832030362", maps:"https://maps.app.goo.gl/gU6UkZ7FqaBdPjd1A", image:"assets/source-media/image24.jpeg", description:"Bean TATTOO & PIERCING là một tiệm sử dụng mô hình kết hợp tattoo và piercing, phù hợp với những người yêu thích phong cách body art. Nếu piercing là nhu cầu chính, khách hàng có thể trao đổi trước với tiệm về vị trí xỏ và mẫu trang sức mong muốn để có lựa chọn phù hợp."},
-  {name:"Xỏ Khuyên Đà Nẵng | Piercing Da Nang", district:"Thanh Khê", rating:5.0, reviews:45, address:"270 Trần Cao Vân, phường Thanh Khê", hours:"09:00 - 20:00", phone:"0935 724 421", social:"Xỏ Khuyên Đà Nẵng | Da Nang Piercing", facebook:"https://www.facebook.com/DaNangPiercing", maps:"https://maps.app.goo.gl/3CUL1SpcSdmmK41a6", image:"assets/source-media/image25.jpeg", description:"Đây là cơ sở chuyên về xỏ khuyên tại phường Thanh Khê, Đà Nẵng. Tiệm cung cấp các dịch vụ xỏ ở nhiều vị trí khác nhau, phù hợp cả với người mới bắt đầu và khách hàng muốn thực hiện thêm nhiều lỗ xỏ. Ngoài lựa chọn vị trí, khách hàng còn có thể tham khảo các mẫu trang sức piercing để kết hợp thành nhiều kiểu dáng khác nhau. Đây là địa chỉ phù hợp với những người muốn tập trung vào trải nghiệm xỏ và xây dựng phong cách tai cá nhân."},
+  {name:"Xỏ Khuyên Đà Nẵng | Piercing Danang", district:"Thanh Khê", rating:5.0, reviews:45, address:"270 Trần Cao Vân, phường Thanh Khê", hours:"09:00 - 20:00", phone:"0935 724 421", social:"Xỏ Khuyên Đà Nẵng | Da Nang Piercing", facebook:"https://www.facebook.com/DaNangPiercing", maps:"https://maps.app.goo.gl/3CUL1SpcSdmmK41a6", image:"assets/source-media/image25.jpeg", description:"Đây là cơ sở chuyên về xỏ khuyên tại phường Thanh Khê, Đà Nẵng. Tiệm cung cấp các dịch vụ xỏ ở nhiều vị trí khác nhau, phù hợp cả với người mới bắt đầu và khách hàng muốn thực hiện thêm nhiều lỗ xỏ. Ngoài lựa chọn vị trí, khách hàng còn có thể tham khảo các mẫu trang sức piercing để kết hợp thành nhiều kiểu dáng khác nhau. Đây là địa chỉ phù hợp với những người muốn tập trung vào trải nghiệm xỏ và xây dựng phong cách tai cá nhân."},
   {name:"Rym's House - Xỏ khuyên Đà Nẵng", district:"Thanh Khê", rating:5.0, reviews:85, address:"118 Lý Thái Tổ, phường Thanh Khê", hours:"09:00 - 21:30", phone:"0963 523 716", social:"Rym's House - Xỏ khuyên Y Tế Huế và Đà Nẵng", facebook:"https://www.facebook.com/bamlotaichuanyte", maps:"https://maps.app.goo.gl/yo7cVXUWiBNFR5wr6", image:"assets/source-media/image27.jpeg", description:"Rym's House tạo dấu ấn với định hướng xỏ khuyên và bấm lỗ tai, trong đó yếu tố an toàn được thể hiện ngay từ tên gọi Facebook của tiệm với cụm từ “Xỏ khuyên Y tế”. Đây là lựa chọn phù hợp cho những người còn khá mới với piercing hoặc đang tìm hiểu về hình thức bấm lỗ tai."},
   {name:"X28 Ink - Tattoo - Piercing", district:"Thanh Khê", rating:4.9, reviews:27, address:"31/12 Huỳnh Ngọc Huệ, phường Thanh Khê", hours:"09:00 - 21:00", phone:"0782 115 409", social:"X28 Ink - Tattoo - Piercing cơ sở 1", facebook:"https://www.facebook.com/profile.php?id=61558403788887", maps:"https://maps.app.goo.gl/C67nkZdVo3EvFYCq6", image:"assets/source-media/image30.jpeg", description:"X28 Ink - Tattoo & Piercing là cơ sở xăm hình và xỏ khuyên tại phường Thanh Khê, Đà Nẵng. Tiệm thực hiện nhiều kiểu piercing ở các vị trí khác nhau và cung cấp trang sức để kết hợp với từng lỗ xỏ. X28 cũng tư vấn khách hàng lựa chọn vị trí và loại khuyên phù hợp với nhu cầu sử dụng."},
   {name:"Yotats Tattoo & Piercing", district:"An Khê", rating:4.9, reviews:47, address:"66 Đặng Như Mai, phường An Khê", hours:"Luôn mở cửa", phone:"0336 606 439", social:"Yo Tattoo & Piercing", facebook:"https://www.facebook.com/share/1BvWdh53XG/", maps:"https://maps.app.goo.gl/YpFAQ5QWfJc3W4N47", image:"assets/source-media/image33.jpeg", description:"Yotats Tattoo & Piercing là một địa chỉ có thể tham khảo nếu bạn đang tìm dịch vụ xỏ khuyên tại phường An Khê. Tiệm theo phong cách body art, trong đó piercing là một lựa chọn dành cho khách hàng muốn tạo điểm nhấn trên tai hoặc bổ sung thêm các vị trí xỏ."},
@@ -341,7 +341,7 @@ function renderHeader() {
   document.getElementById("site-header").innerHTML = `
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="brand" href="index.html" aria-label="Piercing Da Nang - Trang chủ"><img src="${ASSET}logo-transparent.png" alt="Piercing Da Nang"></a>
+        <a class="brand" href="index.html" aria-label="Piercing Danang - Trang chủ"><img src="${ASSET}logo-transparent.png" alt="Piercing Danang"></a>
         <nav class="desktop-nav" aria-label="Điều hướng chính">
           ${nav.map(([key,label,url]) => `<a class="${page===key ? "active" : ""}" href="${url}">${label}</a>`).join("")}
         </nav>
@@ -356,7 +356,7 @@ function renderHeader() {
     <div class="search-overlay" id="searchOverlay" aria-hidden="true">
       <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Tìm kiếm">
         <button class="icon-button search-close" id="searchClose" aria-label="Đóng tìm kiếm">${icon("close")}</button>
-        <p class="eyebrow">Tìm trong Piercing Da Nang</p>
+        <p class="eyebrow">Tìm trong Piercing Danang</p>
         <form action="search.html" class="global-search">
           ${icon("search")}<input name="q" type="search" placeholder="Tên tiệm, địa chỉ, bài viết..." autofocus><button type="submit">Tìm kiếm ${icon("arrow")}</button>
         </form>
@@ -369,7 +369,7 @@ function renderFooter() {
   document.getElementById("site-footer").innerHTML = `
     <footer class="site-footer">
       <div class="container footer-grid">
-        <div class="footer-brand"><img src="${ASSET}logo-transparent.png" alt="Piercing Da Nang"><p>Cung cấp thông tin về các địa điểm xỏ khuyên uy tín, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div>
+        <div class="footer-brand"><img src="${ASSET}logo-transparent.png" alt="Piercing Danang"><p>Cung cấp thông tin về các địa điểm xỏ khuyên uy tín, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div>
         <div><h3>Cam kết</h3><p>${icon("check")}Thông tin chính xác, cập nhật thường xuyên</p><p>${icon("check")}Đánh giá khách quan, minh bạch</p><p>${icon("check")}Vì cộng đồng xỏ khuyên an toàn</p></div>
         <div><h3>Liên hệ</h3><p>${icon("phone")}0813 041 078</p><p>${icon("mail")}piercingdanang@gmail.com</p><p>${icon("pin")}52 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p><nav class="footer-social" aria-label="Mạng xã hội"><a href="https://www.tiktok.com/@_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">${socialIcon("tiktok")}</a><a href="https://www.instagram.com/_piercing.danang" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">${socialIcon("instagram")}</a><a href="https://www.facebook.com/piercingdanangg" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">${socialIcon("facebook")}</a></nav></div>
       </div>
@@ -413,7 +413,7 @@ function breadcrumb(items) {
 }
 
 function renderHome() {
-  document.title = "Piercing DaNang | Khám Phá Địa Điểm Xỏ Khuyên Tại Đà Nẵng";
+  document.title = "Piercing Danang | Khám Phá Địa Điểm Xỏ Khuyên Tại Đà Nẵng";
   setSocialMeta(
     document.title,
     "Piercing Danang tổng hợp địa điểm xỏ khuyên tại Đà Nẵng, xu hướng piercing, kiến thức cơ bản và hướng dẫn chăm sóc lỗ xỏ an toàn.",
@@ -473,7 +473,7 @@ function renderHome() {
 }
 
 function renderLocations() {
-  document.title = "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
+  document.title = "Địa điểm Xỏ Khuyên Đà Nẵng | Piercing Danang";
   setSocialMeta(document.title, "Khám phá các địa điểm xỏ khuyên uy tín tại Đà Nẵng.", "assets/images/city.jpg", "https://piercingdanang.info.vn/locations.html", "website");
   renderDirectory(true);
   document.getElementById("app").insertAdjacentHTML("afterbegin", hero(
@@ -485,7 +485,7 @@ function renderLocations() {
 }
 
 function renderTrends() {
-  document.title = "Xu hướng Xỏ Khuyên 2026 | Piercing Da Nang";
+  document.title = "Xu hướng Xỏ Khuyên 2026 | Piercing Danang";
   setSocialMeta(document.title, "Cập nhật các xu hướng xỏ khuyên mới nhất.", "assets/images/ear-card.jpg", "https://piercingdanang.info.vn/trends.html", "website");
   const trendArticles = [...new Map(
     managedArticles
@@ -506,7 +506,7 @@ function renderTrends() {
 }
 
 function renderKnowledge() {
-  document.title = "Kiến thức Xỏ Khuyên | Piercing Da Nang";
+  document.title = "Kiến thức Xỏ Khuyên | Piercing Danang";
   setSocialMeta(document.title, "Kiến thức xỏ khuyên an toàn từ chuẩn bị đến chăm sóc.", "assets/images/process.jpg", "https://piercingdanang.info.vn/knowledge.html", "website");
   const knowledgeArticles = [...new Map(
     managedArticles
@@ -527,7 +527,7 @@ function renderKnowledge() {
 }
 
 function renderCare() {
-  document.title = "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Da Nang";
+  document.title = "Cách Chăm Sóc Lỗ Xỏ Khuyên | Piercing Danang";
   setSocialMeta(document.title, "Hướng dẫn chăm sóc lỗ xỏ sau khi xỏ khuyên.", "assets/images/aftercare.jpg", "https://piercingdanang.info.vn/care.html", "website");
   const careCategories = ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"];
   const careArticles = [...new Map(
@@ -554,10 +554,10 @@ function renderSearch() {
   const query = params.get("q")?.trim();
   const district = params.get("district")?.trim();
   document.title = query
-    ? `Tìm kiếm "${query}" | Piercing Da Nang`
+    ? `Tìm kiếm "${query}" | Piercing Danang`
     : district
-      ? `Tiệm xỏ khuyên phường ${district} | Piercing Da Nang`
-      : "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Da Nang";
+      ? `Tiệm xỏ khuyên phường ${district} | Piercing Danang`
+      : "Tìm Tiệm Xỏ Khuyên Đà Nẵng | Piercing Danang";
   setSocialMeta(document.title, "Tìm tiệm xỏ khuyên tại các phường ở Đà Nẵng.", "assets/images/map-danang.jpg", "https://piercingdanang.info.vn/search.html", "website");
   renderDirectory(false);
 }
@@ -863,7 +863,7 @@ function formatSectionContent(text, isLocationArticle = false) {
 function renderArticle() {
   const slug = document.body.dataset.articleSlug || new URLSearchParams(location.search).get("slug") || articles[7].slug;
   const article = articles.find(a=>a.slug===slug) || articles[7];
-  document.title = `${article.title} | Piercing Da Nang`;
+  document.title = `${article.title} | Piercing Danang`;
   const staticPath = article.staticPath || `posts/${article.slug}.html`;
   let canonical = document.querySelector('link[rel="canonical"]');
   if (!canonical) {

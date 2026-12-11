@@ -215,7 +215,7 @@ function buildArticleHtml(article) {
   <meta name="twitter:image" content="https://piercingdanang.info.vn/${escapeHtml(article.image || DEFAULT_IMAGE)}">
   <base href="../">
   <link rel="icon" href="data:,">
-  <title>${title} | Piercing Da Nang</title>
+  <title>${title} | Piercing Danang</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
@@ -228,7 +228,7 @@ function buildArticleHtml(article) {
   <div id="site-header">
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="brand" href="index.html"><img src="assets/images/logo-transparent.png" alt="Piercing Da Nang"></a>
+        <a class="brand" href="index.html"><img src="assets/images/logo-transparent.png" alt="Piercing Danang"></a>
         <nav class="desktop-nav" aria-label="Điều hướng chính">
           <a href="index.html">Trang chủ</a><a href="locations.html">Địa điểm xỏ khuyên</a><a href="trends.html">Xu hướng</a><a href="knowledge.html">Kiến thức xỏ khuyên</a><a href="care.html">Cách chăm sóc</a>
         </nav>
@@ -251,7 +251,7 @@ function buildArticleHtml(article) {
       </div>
     </article>
   </main>
-  <div id="site-footer"><footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="assets/images/logo-transparent.png" alt="Piercing Da Nang"></div><p>Cung cấp thông tin về các địa điểm xỏ khuyên, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div></footer></div>
+  <div id="site-footer"><footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="assets/images/logo-transparent.png" alt="Piercing Danang"></div><p>Cung cấp thông tin về các địa điểm xỏ khuyên, kiến thức và hướng dẫn chăm sóc lỗ xỏ tại Đà Nẵng.</p></div></footer></div>
   <script>window.PD_GENERATED_ARTICLES = ${embedded};<\/script>
   <script src="i18n.js"></script>
   <script src="content/generated-articles.js"></script>
