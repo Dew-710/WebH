@@ -214,6 +214,90 @@ function articleUrl(slug) {
   return article?.staticPath || `article.html?slug=${encodeURIComponent(slug)}`;
 }
 
+const RELATED_ARTICLE_SLUGS = {
+  "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi": [
+    "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu",
+    "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo",
+    "lo-xo-khuyen-co-mui-hoi-nguyen-nhan-va-cach-xu-ly"
+  ],
+  "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay": [
+    "nhung-kieu-xo-khuyen-tai-duoc-yeu-thich-hien-nay",
+    "phong-cach-xo-khuyen-dep-goi-y-cach-phoi-khuyen-ca-tinh",
+    "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc"
+  ],
+  "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu": [
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi",
+    "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc",
+    "lo-xo-khuyen-bi-chay-mau-khi-nao-can-luu-y"
+  ],
+  "lo-xo-khuyen-bi-chay-mau-khi-nao-can-luu-y": [
+    "lo-xo-khuyen-co-mui-hoi-nguyen-nhan-va-cach-xu-ly",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi",
+    "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu"
+  ],
+  "lo-xo-khuyen-co-mui-hoi-nguyen-nhan-va-cach-xu-ly": [
+    "lo-xo-khuyen-bi-chay-mau-khi-nao-can-luu-y",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi",
+    "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu"
+  ],
+  "nhung-kieu-xo-khuyen-tai-duoc-yeu-thich-hien-nay": [
+    "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay",
+    "phong-cach-xo-khuyen-dep-goi-y-cach-phoi-khuyen-ca-tinh",
+    "xo-khuyen-hay-bam-khuyen-dau-hon-nhung-dieu-ban-nen-biet"
+  ],
+  "phong-cach-xo-khuyen-dep-goi-y-cach-phoi-khuyen-ca-tinh": [
+    "nhung-kieu-xo-khuyen-tai-duoc-yeu-thich-hien-nay",
+    "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay",
+    "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin"
+  ],
+  "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin": [
+    "tiem-xo-khuyen-gan-day-o-da-nang-cach-tim-dia-chi-phu-hop-va-an-toan",
+    "dia-diem-xo-khuyen-da-nang-goi-y-cac-tiem-xo-khuyen-dang-tham-khao",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ],
+  "tiem-xo-khuyen-gan-day-o-da-nang-cach-tim-dia-chi-phu-hop-va-an-toan": [
+    "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin",
+    "dia-diem-xo-khuyen-da-nang-goi-y-cac-tiem-xo-khuyen-dang-tham-khao",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ],
+  "xo-khuyen-co-can-kieng-gi-khong-nhung-dieu-can-luu-y-sau-khi-xo": [
+    "xo-khuyen-kieng-ruou-bia-bao-lau-nhung-luu-y-sau-khi-xo-khuyen",
+    "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ],
+  "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo": [
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi",
+    "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu",
+    "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc"
+  ],
+  "xo-khuyen-hay-bam-khuyen-dau-hon-nhung-dieu-ban-nen-biet": [
+    "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay",
+    "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ],
+  "xo-khuyen-kieng-ruou-bia-bao-lau-nhung-luu-y-sau-khi-xo-khuyen": [
+    "xo-khuyen-co-can-kieng-gi-khong-nhung-dieu-can-luu-y-sau-khi-xo",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi",
+    "xo-khuyen-co-di-boi-duoc-khong-nhung-dieu-can-biet-sau-khi-xo"
+  ],
+  "xo-khuyen-sun-tai-bao-lau-thi-lanh-thoi-gian-hoi-phuc-va-cach-cham-soc": [
+    "cham-soc-khuyen-sau-khi-xo-lo-trinh-hoi-phuc-theo-tung-vi-tri-va-dau-hieu-can-luu",
+    "cac-vi-tri-xo-khuyen-dep-va-pho-bien-hien-nay",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ],
+  "dia-diem-xo-khuyen-da-nang-goi-y-cac-tiem-xo-khuyen-dang-tham-khao": [
+    "tiem-xo-khuyen-da-nang-kinh-nghiem-lua-chon-dia-chi-uy-tin",
+    "tiem-xo-khuyen-gan-day-o-da-nang-cach-tim-dia-chi-phu-hop-va-an-toan",
+    "cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi"
+  ]
+};
+
+function relatedArticlesFor(article) {
+  return (RELATED_ARTICLE_SLUGS[article.slug] || [])
+    .map(slug => articles.find(item => item.slug === slug))
+    .filter(Boolean);
+}
+
 function articleImage(article) {
   const image = article?.image || "hero-ear.jpg";
   return /^(?:data:|https?:|blob:|\/|assets\/)/i.test(image) ? image : `${ASSET}${image}`;
@@ -276,7 +360,7 @@ function renderHeader() {
         <form action="search.html" class="global-search">
           ${icon("search")}<input name="q" type="search" placeholder="Tên tiệm, địa chỉ, bài viết..." autofocus><button type="submit">Tìm kiếm ${icon("arrow")}</button>
         </form>
-        <div class="quick-links"><a href="article.html?slug=11-nguyen-tac-cham-soc-lo-xo">Chăm sóc lỗ xỏ</a><a href="locations.html">Tiệm uy tín</a><a href="trends.html">Xu hướng mới</a></div>
+        <div class="quick-links"><a href="${articleUrl("cach-cham-soc-lo-xo-khuyen-dung-cach-cho-nguoi-moi")}">Chăm sóc lỗ xỏ</a><a href="locations.html">Tiệm uy tín</a><a href="trends.html">Xu hướng mới</a></div>
       </div>
     </div>`;
 }
@@ -329,10 +413,10 @@ function breadcrumb(items) {
 }
 
 function renderHome() {
-  document.title = "Piercing Da Nang | Tiệm xỏ khuyên uy tín tại Đà Nẵng";
+  document.title = "Piercing Danang | Cẩm Nang Xỏ Khuyên Đà Nẵng";
   setSocialMeta(
     document.title,
-    "Khám phá địa điểm xỏ khuyên uy tín, xu hướng và cách chăm sóc lỗ xỏ tại Đà Nẵng.",
+    "Piercing Danang tổng hợp địa điểm xỏ khuyên tại Đà Nẵng, xu hướng piercing, kiến thức cơ bản và hướng dẫn chăm sóc lỗ xỏ an toàn.",
     "assets/images/hero-ear.jpg",
     "https://piercingdanang.info.vn/",
     "website"
@@ -340,7 +424,7 @@ function renderHome() {
   setJsonLd("website-schema", {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Piercing Da Nang",
+    "name": "Piercing Danang",
     "url": "https://piercingdanang.info.vn/"
   });
   setJsonLd("organization-schema", {
@@ -844,13 +928,7 @@ function renderArticle() {
   const sections = article.principles
     ? article.principles.map((title,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${i+1}. ${title}</h2><p>${principleText(i)}</p></section>`).join("")
     : article.sections.map((s,i)=>`<section id="section-${i+1}" class="blog-section"><h2>${formatSectionHeading(s[0], i)}</h2>${formatSectionContent(s[1], article.category === "Địa điểm")}${article.category === "Địa điểm" && i > 0 && i < 4 ? `<ul><li>Thông tin và đánh giá được tổng hợp để bạn tham khảo trước khi đặt lịch.</li><li>Nên liên hệ trực tiếp để xác nhận giờ mở cửa và loại trang sức phù hợp.</li></ul>` : ""}</section>`).join("");
-  const relatedGroups = [
-    ["Địa điểm", "Kinh nghiệm"],
-    ["Xu hướng"],
-    ["Kiến thức"],
-    ["Cách chăm sóc", "Vệ sinh lỗ xỏ", "Dấu hiệu cần lưu ý", "Sản phẩm chăm sóc"]
-  ];
-  const related = relatedGroups.map(categories => randomRelatedArticle(categories, article.slug)).filter(Boolean);
+  const related = relatedArticlesFor(article);
   document.getElementById("app").innerHTML = `
     <article class="blog-page">
       <div class="container blog-breadcrumb">${breadcrumb([[article.category, categoryUrl(article.category)],[article.title,""]])}</div>
@@ -864,15 +942,6 @@ function renderArticle() {
         <aside class="related-sidebar"><h2>Bài viết liên quan</h2>${related.map(sidebarCard).join("")}</aside>
       </div>
     </article>`;
-}
-
-function randomRelatedArticle(categories, excludedSlug) {
-  const candidates = [...new Map(
-    articles
-      .filter(item => categories.includes(item.category) && item.slug !== excludedSlug)
-      .map(item => [item.slug, item])
-  ).values()];
-  return candidates.length ? candidates[Math.floor(Math.random() * candidates.length)] : null;
 }
 
 function sidebarCard(article) {
