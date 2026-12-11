@@ -413,7 +413,7 @@ function breadcrumb(items) {
 }
 
 function renderHome() {
-  document.title = "Piercing Danang | Cẩm Nang Xỏ Khuyên Đà Nẵng";
+  document.title = "Piercing DaNang | Khám Phá Địa Điểm Xỏ Khuyên Tại Đà Nẵng";
   setSocialMeta(
     document.title,
     "Piercing Danang tổng hợp địa điểm xỏ khuyên tại Đà Nẵng, xu hướng piercing, kiến thức cơ bản và hướng dẫn chăm sóc lỗ xỏ an toàn.",
